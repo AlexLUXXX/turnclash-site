@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turnclash: Морський бій, Дурак, Шашки, Нарди і Шахи</title>
+<meta name="description" content="Turnclash: п'ять настільних ігор в одній. Грайте з комп'ютером або з друзями, у 3D і 2D, на iPhone, Android, Mac, Windows і в браузері.">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:title" content="Turnclash">
+<meta property="og:description" content="П'ять настільних ігор в одній: Морський бій, Дурак, Шашки, Нарди і Шахи.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="top">
+  <a class="brand" href="#"><img src="icon.svg" alt="" width="32" height="32"><span>T U R N C L A S H</span></a>
+  <nav>
+    <a href="#games">Ігри</a>
+    <a href="#download">Завантажити</a>
+    <a href="#test">Тестування</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero glass">
+    <p class="kicker">П'ять ігор в одній</p>
+    <h1>Turnclash</h1>
+    <p class="lead">Морський бій, Дурак, Шашки, Нарди і Шахи. Грайте з комп'ютером або з друзями, у 3D і 2D, з голосом і чатом.</p>
+    <div class="actions">
+      <a class="btn hero-btn" href="play/">Грати в браузері</a>
+      <a class="btn glass-btn" href="#download">Завантажити гру</a>
+    </div>
+    <p class="version" id="version">Версія …</p>
+  </section>
+
+  <section id="games" class="games">
+    <article class="card glass"><div class="ico">⚓</div><h3>Морський бій</h3><p>Свій флот, арсенал зброї, залп 3×3 і живий океан.</p></article>
+    <article class="card glass"><div class="ico">♠</div><h3>Дурак</h3><p>Підкидний і перевідний, 24, 36 або 52 карти, до 6 гравців.</p></article>
+    <article class="card glass"><div class="ico">⛀</div><h3>Шашки</h3><p>Вісім видів: руські, міжнародні, турецькі, піддавки й інші.</p></article>
+    <article class="card glass"><div class="ico">⚄</div><h3>Нарди</h3><p>Довгі й короткі, у 3D з кидком костей.</p></article>
+    <article class="card glass"><div class="ico">♞</div><h3>Шахи</h3><p>Комп'ютер від новачка до сильного гравця.</p></article>
+  </section>
+
+  <section class="features glass">
+    <h2>Що є в кожній грі</h2>
+    <ul>
+      <li><b>3D і 2D:</b> перемикайте вигляд у будь-який момент.</li>
+      <li><b>Лобі:</b> кімнати за кодом, швидка гра і запрошення друзів.</li>
+      <li><b>Друзі:</b> чат, дзвінки і кімната з голосом до 8 людей.</li>
+      <li><b>Звання і статистика:</b> зал слави для кожної гри.</li>
+      <li><b>Чесна гра:</b> без реклами, квестів і бойових пропусків.</li>
+    </ul>
+  </section>
+
+  <section id="download" class="glass block">
+    <h2>Завантажити</h2>
+    <div class="grid">
+      <a class="dl" data-file="Turnclash-Android.apk" href="#">
+        <b>Android</b><span>Файл APK. Після завантаження дозвольте встановлення з браузера.</span>
+      </a>
+      <a class="dl" data-file="Turnclash-Windows-x64.zip" href="#">
+        <b>Windows</b><span>Архів ZIP для 64-бітної Windows. Розпакуйте і запустіть Zalp.exe.</span>
+      </a>
+      <a class="dl" data-file="Turnclash-Mac.zip" href="#">
+        <b>Mac</b><span>Архів ZIP. Якщо Mac не відкриває застосунок, краще поставити гру через TestFlight нижче.</span>
+      </a>
+      <a class="dl" href="play/">
+        <b>Браузер</b><span>Без встановлення. Гра з комп'ютером і з друзями через Лобі. Дзвінків у браузері немає.</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="test" class="glass block">
+    <h2>Тестування</h2>
+    <p>Нові версії спершу виходять у TestFlight від Apple. Встановіть застосунок TestFlight, потім натисніть посилання.</p>
+    <div class="grid two">
+      <a class="dl" id="tf-ios" href="#"><b>iPhone і iPad</b><span id="tf-ios-note">Скоро</span></a>
+      <a class="dl" id="tf-mac" href="#"><b>Mac</b><span id="tf-mac-note">Скоро</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Turnclash · <span id="foot-version"></span> · Зроблено в Україні</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
