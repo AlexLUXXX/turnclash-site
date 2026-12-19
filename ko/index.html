@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Turnclash — 해전 게임, 두락, 체커, 백개먼(나르디), 체스를 친구와 온라인 3D로</title>
+<meta name="description" content="해전 게임, 두락, 체커, 백개먼(나르디), 체스를 친구와 온라인으로 또는 컴퓨터와 즐기세요. 진짜 3D, 음성 채팅, 코드로 들어가는 방, 광고 없음. iPhone, Android, Mac, Windows, 브라우저 지원.">
+<link rel="canonical" href="https://turnclash.com/ko/">
+<link rel="alternate" hreflang="uk" href="https://turnclash.com/">
+<link rel="alternate" hreflang="en" href="https://turnclash.com/en/">
+<link rel="alternate" hreflang="de" href="https://turnclash.com/de/">
+<link rel="alternate" hreflang="es" href="https://turnclash.com/es/">
+<link rel="alternate" hreflang="fr" href="https://turnclash.com/fr/">
+<link rel="alternate" hreflang="pl" href="https://turnclash.com/pl/">
+<link rel="alternate" hreflang="pt" href="https://turnclash.com/pt/">
+<link rel="alternate" hreflang="tr" href="https://turnclash.com/tr/">
+<link rel="alternate" hreflang="ja" href="https://turnclash.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://turnclash.com/ko/">
+<link rel="alternate" hreflang="zh" href="https://turnclash.com/zh/">
+<link rel="alternate" hreflang="ru" href="https://turnclash.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://turnclash.com/en/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070d">
+<meta property="og:site_name" content="Turnclash">
+<meta property="og:title" content="Turnclash — 친구와 함께하는 클래식 보드게임 온라인 3D">
+<meta property="og:description" content="해전 게임, 두락, 체커, 나르디, 체스. 음성과 채팅으로 친구와, 또는 컴퓨터와 대결하세요. 광고 없음.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://turnclash.com/ko/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://turnclash.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://turnclash.com/img/share.jpg">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "VideoGame", "name": "Turnclash", "url": "https://turnclash.com/ko/", "image": "https://turnclash.com/img/share.jpg", "inLanguage": "ko", "description": "3D 클래식 보드게임: 해전 게임, 두락, 체커, 백개먼(나르디), 체스. 음성과 채팅으로 친구와 온라인 대결, 또는 컴퓨터와.", "genre": ["보드게임", "카드게임", "전략"], "gamePlatform": ["iOS", "Android", "macOS", "Windows", "Web browser"], "applicationCategory": "GameApplication", "operatingSystem": "iOS, Android, macOS, Windows, Web", "playMode": ["SinglePlayer", "MultiPlayer"], "author": {"@type": "Organization", "name": "LUX Company"}, "publisher": {"@type": "Organization", "name": "LUX Company"}}, {"@context": "https://schema.org", "@type": "WebSite", "name": "Turnclash", "url": "https://turnclash.com/ko/", "inLanguage": "ko"}]</script>
+<script>window.TC = {"version_word": "테스트 버전", "from_word": "", "soon": "곧 출시", "tf_open": "TestFlight에서 열기", "fb_short": "무슨 일이 있었는지 몇 마디 적어 주세요.", "fb_sending": "보내는 중…", "fb_ok": "감사합니다! 의견을 받았습니다.", "fb_err": "보내지 못했습니다. 연결을 확인하고 다시 시도하세요.", "fb_mail": "메일 앱을 여는 중입니다. 보내기만 누르면 됩니다.", "fb_later": "의견 접수가 곧 시작됩니다.", "fb_k1": "버그", "fb_k2": "아이디어", "fb_k3": "기타", "lang": "ko", "langs": {"uk": {"path": "/", "hint": "Сайт українською", "tag": "uk"}, "en": {"path": "/en/", "hint": "View this site in English", "tag": "en"}, "de": {"path": "/de/", "hint": "Diese Seite auf Deutsch", "tag": "de"}, "es": {"path": "/es/", "hint": "Ver este sitio en español", "tag": "es"}, "fr": {"path": "/fr/", "hint": "Voir ce site en français", "tag": "fr"}, "pl": {"path": "/pl/", "hint": "Zobacz stronę po polsku", "tag": "pl"}, "pt": {"path": "/pt/", "hint": "Ver este site em português", "tag": "pt-br"}, "tr": {"path": "/tr/", "hint": "Bu siteyi Türkçe gör", "tag": "tr"}, "ja": {"path": "/ja/", "hint": "日本語で表示", "tag": "ja"}, "ko": {"path": "/ko/", "hint": "한국어로 보기", "tag": "ko"}, "zh": {"path": "/zh/", "hint": "查看简体中文版", "tag": "zh-cn"}, "ru": {"path": "/ru/", "hint": "Сайт на русском", "tag": "ru"}}};
+/* Мова: сайт сам відкриває сторінку мовою браузера, а вибір із меню запам'ятовує. Пошукових роботів не перекидаємо. */
+(function (T) {
+  try {
+    if (T.lang !== "uk" || /bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent)) return;
+    // Повернення зі сторінки гри має зберегти обрану мову й розділ.
+    if (document.referrer && new URL(document.referrer).origin === location.origin) return;
+    var saved = localStorage.getItem("tc-lang");
+    var want = saved && T.langs[saved] ? saved : "";
+    if (!want) {
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+      for (var i = 0; i < prefs.length && !want; i++) {
+        var two = String(prefs[i]).toLowerCase().slice(0, 2);
+        if (T.langs[two]) want = two;
+        else if (two === "be") want = "uk";
+      }
+      if (!want) want = "en";
+    }
+    if (want === T.lang || sessionStorage.getItem("tc-lang-jump")) return;
+    sessionStorage.setItem("tc-lang-jump", "1");
+    location.replace(T.langs[want].path + location.hash);
+  } catch (e) {}
+})(window.TC);
+</script>
+</head>
+<body>
+<!-- Згенеровано tools/site/build_site.py. Правити там, не тут. -->
+
+<div class="bg" aria-hidden="true">
+  <div class="bg-glow bg-glow-c"></div>
+  <div class="bg-glow bg-glow-o"></div>
+  <div class="bg-floor"></div>
+  <div class="bg-grain"></div>
+</div>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="/ko/" aria-label="Turnclash">
+      <img src="/icon.svg" alt="" width="34" height="34">
+      <span class="wordmark"><b>TURN</b><i>CLASH</i></span>
+    </a>
+    <nav class="nav">
+      <a href="#games">게임</a>
+      <a href="#features">기능</a>
+      <a href="#download">설치</a>
+      <a href="#feedback">의견 보내기</a>
+    </nav>
+    <details class="lang">
+      <summary aria-label="언어"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span>KO</span></summary>
+      <div class="lang-menu">
+        <a href="/" hreflang="uk" lang="uk" data-lang="uk">Українська</a>
+        <a href="/en/" hreflang="en" lang="en" data-lang="en">English</a>
+        <a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+        <a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a>
+        <a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+        <a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+        <a href="/pt/" hreflang="pt" lang="pt-BR" data-lang="pt">Português</a>
+        <a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+        <a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+        <a href="/ko/" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a>
+        <a href="/zh/" hreflang="zh" lang="zh-CN" data-lang="zh">简体中文</a>
+        <a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+
+  <!-- Перший екран: два промені назустріч, як у заставці гри -->
+  <section class="hero">
+    <div class="beams" aria-hidden="true">
+      <span class="beam beam-c"></span>
+      <span class="beam beam-o"></span>
+      <span class="flash"></span>
+    </div>
+
+    <div class="hero-in">
+      <div class="hero-text">
+        <a class="beta reveal" href="#beta"><span class="beta-tag">베타</span><span id="version">테스트 버전 10.6.2</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+        <p class="eyebrow reveal"><span class="dot"></span>클래식 게임 · 살아 있는 3D · 친구와 함께</p>
+        <h1 class="reveal">
+          <span class="h1-turn">자리에 앉아요.</span>
+          <span class="h1-clash">친구들이 와 있어요.</span>
+        </h1>
+        <p class="lead reveal">해전 게임, 두락, 체커, 나르디, 체스를 진짜 3D로. 컴퓨터와도, 친구와도 즐길 수 있습니다. 음성, 채팅, 코드로 들어가는 방, 그리고 광고 없는 공정한 게임.</p>
+        <div class="actions reveal">
+          <a class="btn btn-primary" href="#download" data-get>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg>
+            게임 다운로드
+          </a>
+          <a class="btn btn-glass" href="/play/index.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+            브라우저에서 플레이
+          </a>
+        </div>
+        <p class="first-run reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>브라우저에서 첫 실행은 최대 1분 정도 걸릴 수 있습니다. 게임은 한 번만 내려받습니다.</p>
+        <ul class="platforms reveal">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>iPhone</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="2.5" width="15" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>iPad</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17V11a7 7 0 0 1 14 0v6z"/><path d="M8 5.5 6.6 3.5M16 5.5l1.4-2"/><circle cx="9.3" cy="10.5" r=".7"/><circle cx="14.7" cy="10.5" r=".7"/><path d="M5 13.5h14"/></svg>Android</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="11.5" rx="2"/><path d="M2 19.5h20"/></svg>Mac</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.6 10.5 4.6v6.9h-7zM12.5 4.3l8-1.1v8.3h-8zM3.5 12.5h7v6.9l-7-1zM12.5 12.5h8v8.3l-8-1.1z"/></svg>Windows</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c-2.3 0-3.6 1.9-3.6 4.4 0 1.5-.4 2.6-1.4 4-1.3 1.8-2.4 3.7-2.4 5.9 0 .9.3 1.6.8 2.1L8 20.8c1.2.5 2.6.7 4 .7s2.8-.2 4-.7l2.6-1.6c.5-.5.8-1.2.8-2.1 0-2.2-1.1-4.1-2.4-5.9-1-1.4-1.4-2.5-1.4-4 0-2.5-1.3-4.4-3.6-4.4Z"/><circle cx="10.6" cy="7.4" r=".6"/><circle cx="13.4" cy="7.4" r=".6"/><path d="M10.9 9.4 12 10.2l1.1-.8"/></svg>Linux</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z"/></svg>브라우저</li>
+        </ul>
+      </div>
+
+      <div class="fan" aria-hidden="true">
+        <div class="fan-card" style="--i:0"><img src="/img/durak.jpg" alt=""></div>
+        <div class="fan-card" style="--i:1"><img src="/img/checkers.jpg" alt=""></div>
+        <div class="fan-card" style="--i:2"><img src="/img/sea.jpg" alt=""></div>
+        <div class="fan-card" style="--i:3"><img src="/img/chess.jpg" alt=""></div>
+        <div class="fan-card" style="--i:4"><img src="/img/nardy.jpg" alt=""></div>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#games" aria-label="아래로 스크롤"><span></span></a>
+  </section>
+
+  <!-- Ігри -->
+  <section class="section" id="games">
+    <div class="sec-head reveal">
+      <p class="eyebrow">게임</p>
+      <h2>게임마다 <em>각자의 테이블</em></h2>
+      <p class="sec-lead">모든 게임을 따로 정성껏 만들었습니다. 조명도, 보드도, 말도, 규칙도 저마다 다릅니다. 모든 게임에 3D와 2D, 난이도별 컴퓨터, 타이머, 친구와의 대결이 있습니다. 새 게임은 업데이트로 추가됩니다.</p>
+    </div>
+
+    <div class="games">
+      <article class="game tilt reveal" style="--acc:#52adff">
+        <img src="/img/sea.jpg" alt="3D 해전 게임: 저녁 바다 위 격자에 떠 있는 함대" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13"/><path d="M12 4.5 18 14h-6z"/><path d="M12 7 7.5 14H12"/><path d="M3.5 17h17l-2.2 3.5H5.7z"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/ko/sea/">해전 게임</a></h3>
+          <button type="button" class="game-more" data-game="sea" aria-haspopup="dialog" aria-label="해전 게임 — 게임 방법">게임 방법<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#ff6b6b">
+        <img src="/img/durak.jpg" alt="두락: 초록 펠트 위의 카드" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="10" height="14" rx="2" transform="rotate(-12 8.5 12)"/><rect x="10.5" y="5" width="10" height="14" rx="2" transform="rotate(10 15.5 12)"/></svg></span>
+        <span class="game-seats" title="2–6"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2–6</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/ko/durak/">두락</a></h3>
+          <button type="button" class="game-more" data-game="durak" aria-haspopup="dialog" aria-label="두락 — 게임 방법">게임 방법<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#ffbd57">
+        <img src="/img/checkers.jpg" alt="3D 보드 위의 체커" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="9" rx="7.5" ry="3.2"/><path d="M4.5 9v3.5c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2V9"/><path d="M4.5 12.5V16c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2v-3.5"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/ko/checkers/">체커</a></h3>
+          <button type="button" class="game-more" data-game="checkers" aria-haspopup="dialog" aria-label="체커 — 게임 방법">게임 방법<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#6be699">
+        <img src="/img/nardy.jpg" alt="말과 주사위가 놓인 나르디(백개먼) 보드" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="10" height="10" rx="2.2" transform="rotate(-10 8 12)"/><rect x="11" y="9" width="10" height="10" rx="2.2" transform="rotate(12 16 14)"/><circle cx="6.3" cy="10.2" r=".9"/><circle cx="9.6" cy="13.6" r=".9"/><circle cx="16" cy="14" r=".9"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/ko/nardy/">나르디</a></h3>
+          <button type="button" class="game-more" data-game="nardy" aria-haspopup="dialog" aria-label="나르디 — 게임 방법">게임 방법<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#b39aff">
+        <img src="/img/chess.jpg" alt="초록 보드 위의 체스 대국" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h11"/><path d="M8.5 20c0-3.5 1.4-5.3 3-7l-3.6.6L6.5 11 11 5.5l1-2.5 1.2 2.6c3.2 1.4 4.8 4.8 4.8 9V20"/><circle cx="12.4" cy="8.6" r=".7"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/ko/chess/">체스</a></h3>
+          <button type="button" class="game-more" data-game="chess" aria-haspopup="dialog" aria-label="체스 — 게임 방법">게임 방법<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Можливості -->
+  <section class="section" id="features">
+    <div class="sec-head reveal">
+      <p class="eyebrow">기능</p>
+      <h2>함께 즐기세요, <em>한 테이블에 앉은 것처럼</em></h2>
+    </div>
+
+    <div class="bento">
+      <div class="tile tile-wide reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="9" height="13" rx="2"/><rect x="14" y="8" width="7.5" height="11" rx="1.8"/><path d="M6 15h2M16.8 16h2"/></svg></div>
+        <h3>누구와도 함께</h3>
+        <p>iPhone 대 Android, Mac 대 Windows. 친구는 아무것도 설치하지 않고 브라우저에서 바로 참여할 수 있어요. 음성도 모두 사이에서 작동해요.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></div>
+        <h3>통화와 최대 8명 음성</h3>
+        <p>친구에게 바로 전화하거나 친구 방에 모이세요. 최대 8명이 음성과 채팅으로 함께합니다. iPhone에서는 게임이 백그라운드에 있어도 일반 전화처럼 울리고, 소음 억제와 에코 제거로 깨끗하게 들려요.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>친구의 판 관전</h3>
+        <p>허락을 받고 친구가 플레이하는 모습을 실시간으로 보세요. 테이블, 수, 모든 순간을요.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.6-2.1-.4-1.2.4-2.4 1.7-2.4H18a3 3 0 0 0 3-3 9 9 0 0 0-9-7.5Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="8" r="1"/></svg></div>
+        <h3>나만의 스타일</h3>
+        <p>상대를 놀릴 게임 캐릭터 스티커와 어두운 테마부터 밝은 테마까지. 테이블 분위기는 시간대에 따라 바뀌어요.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg></div>
+        <h3>인터넷 없이 플레이</h3>
+        <p>집에서 같은 Wi-Fi라면 인터넷이 끊겨도 둘이서 플레이할 수 있어요.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5 12 21l9-4.5"/></svg></div>
+        <h3>진짜 3D와 깔끔한 2D</h3>
+        <p>대작 게임 같은 빛과 그림자, 질감. 단순한 게 좋다면 대국 중에도 언제든 2D로 바꿀 수 있습니다.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><circle cx="17.5" cy="17.5" r="3.5"/></svg></div>
+        <h3>게임마다 깊이 있게</h3>
+        <p>체커 8종. 24·36·52장 카드로 최대 6명이 하는 두라크. 무기 무기고와 기뢰가 있는 해전.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h6"/></svg></div>
+        <h3>로비와 코드로 들어가는 방</h3>
+        <p>빠른 게임, 친구 초대, 코드로 입장하는 방.</p>
+      </div>
+      <div class="tile tile-full tile-accent reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+        <h3>공정한 게임</h3>
+        <p>광고도, 퀘스트도, 배틀 패스도 없습니다. 오직 게임과 함께하는 사람들뿐.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Встановити -->
+  <section class="section" id="download">
+    <div class="sec-head reveal">
+      <p class="eyebrow">설치</p>
+      <h2>당신의 <em>모든 기기에서</em></h2>
+      <p class="sec-lead">iPhone, Android, Mac, Windows의 친구들이 같은 방에서 함께 플레이합니다.</p>
+    </div>
+
+    <div class="beta-note reveal" id="beta">
+      <div class="beta-note-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg></div>
+      <div>
+        <h3>아직 테스트 버전입니다</h3>
+        <p>게임은 빠르게 성장하고 있습니다. 새 버전이 자주 나오며, 아직 완벽하지 않은 부분이 있을 수 있습니다. 첫 실행은 이후보다 오래 걸립니다. 기기에 맞춰 준비하는 중이기 때문입니다. 업데이트하고 새로운 기능을 가장 먼저 만나 보세요.</p>
+      </div>
+    </div>
+
+    <div class="get">
+      <div class="plat reveal" id="test">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+        <h3>iPhone 및 iPad</h3>
+        <p>Apple TestFlight를 통해 설치합니다. 먼저 <a href="https://apps.apple.com/app/testflight/id899247664" target="_blank" rel="noopener">App Store의 TestFlight</a>를 설치하세요.</p>
+        <a class="dl btn btn-primary" id="tf-ios" href="#"><span id="tf-ios-note">곧 출시</span></a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M5 17V11a7 7 0 0 1 14 0v6z"/><path d="M8 5.5 6.6 3.5M16 5.5l1.4-2"/><circle cx="9.3" cy="10.5" r=".7"/><circle cx="14.7" cy="10.5" r=".7"/><path d="M5 13.5h14"/></svg></div>
+        <h3>Android</h3>
+        <p>APK 파일입니다. 다운로드 후 브라우저에서의 설치를 허용하세요.</p>
+        <a class="dl btn btn-primary" data-file="Turnclash-Android.apk" href="#">APK 다운로드</a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="11.5" rx="2"/><path d="M2 19.5h20"/></svg></div>
+        <h3>Mac</h3>
+        <p>가장 쉬운 방법은 TestFlight입니다. 맞지 않으면 ZIP 압축 파일도 있습니다.</p>
+        <a class="dl btn btn-primary" id="tf-mac" href="#"><span id="tf-mac-note">곧 출시</span></a>
+        <a class="dl link-sm" data-file="Turnclash-Mac.zip" href="#">Mac용 ZIP 파일</a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M3.5 5.6 10.5 4.6v6.9h-7zM12.5 4.3l8-1.1v8.3h-8zM3.5 12.5h7v6.9l-7-1zM12.5 12.5h8v8.3l-8-1.1z"/></svg></div>
+        <h3>Windows</h3>
+        <p>64비트 Windows용 ZIP 파일입니다. 압축을 풀고 Turnclash.exe를 실행하세요.</p>
+        <a class="dl btn btn-primary" data-file="Turnclash-Windows-x64.zip" href="#">ZIP 다운로드</a>
+      </div>
+      <div class="plat plat-soon reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M12 2.8c-2.3 0-3.6 1.9-3.6 4.4 0 1.5-.4 2.6-1.4 4-1.3 1.8-2.4 3.7-2.4 5.9 0 .9.3 1.6.8 2.1L8 20.8c1.2.5 2.6.7 4 .7s2.8-.2 4-.7l2.6-1.6c.5-.5.8-1.2.8-2.1 0-2.2-1.1-4.1-2.4-5.9-1-1.4-1.4-2.5-1.4-4 0-2.5-1.3-4.4-3.6-4.4Z"/><circle cx="10.6" cy="7.4" r=".6"/><circle cx="13.4" cy="7.4" r=".6"/><path d="M10.9 9.4 12 10.2l1.1-.8"/></svg></div>
+        <h3>Linux</h3>
+        <p>Linux 버전을 준비하고 있어요. 기다리신다면 피드백으로 알려 주세요.</p>
+        <a class="btn btn-glass off" aria-disabled="true">곧 출시</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Відгук -->
+  <section class="section" id="feedback">
+    <div class="fb reveal">
+      <div class="fb-text">
+        <p class="eyebrow">의견 보내기</p>
+        <h2>함께 <em>더 좋은 게임을 만들어요</em></h2>
+        <p class="sec-lead">버그를 발견했거나, 아이디어가 있거나, 마음에 든 점을 알려 주고 싶나요? 모든 메시지를 저희가 직접 읽습니다. 새로운 기능은 바로 거기서 시작됩니다.</p>
+        <ul class="fb-points">
+          <li><span>🐞</span>버그와 멈춤</li>
+          <li><span>💡</span>아이디어와 새 게임</li>
+          <li><span>❤️</span>마음에 든 점</li>
+        </ul>
+      </div>
+      <form class="fb-form" id="fb-form" novalidate>
+        <div class="fb-kinds" role="radiogroup" aria-label="의견 종류">
+          <label><input type="radio" name="kind" value="bug" checked><span>버그</span></label>
+          <label><input type="radio" name="kind" value="idea"><span>아이디어</span></label>
+          <label><input type="radio" name="kind" value="other"><span>기타</span></label>
+        </div>
+        <div class="fb-row">
+          <label class="fb-field">
+            <span>게임</span>
+            <select name="game">
+              <option value="all">앱 전체</option>
+              <option value="sea">해전 게임</option>
+              <option value="durak">두락</option>
+              <option value="checkers">체커</option>
+              <option value="nardy">나르디</option>
+              <option value="chess">체스</option>
+            </select>
+          </label>
+          <label class="fb-field">
+            <span>기기</span>
+            <select name="device">
+              <option value="ios">iPhone 또는 iPad</option><option value="android">Android</option><option value="mac">Mac</option><option value="windows">Windows</option><option value="web">브라우저</option>
+            </select>
+          </label>
+        </div>
+        <label class="fb-field">
+          <span>메시지</span>
+          <textarea name="text" rows="5" maxlength="3000" placeholder="무슨 일이 있었나요? 어떤 기능을 원하나요?" required></textarea>
+        </label>
+        <label class="fb-field">
+          <span>연락 방법 <i>(선택)</i></span>
+          <input name="contact" type="text" maxlength="120" placeholder="이메일 또는 텔레그램 (@아이디)">
+        </label>
+        <button class="btn btn-primary fb-send" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-6 16-3-7-7-1Z"/></svg>
+          의견 보내기
+        </button>
+        <p class="fb-status" id="fb-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Фінал -->
+  <section class="final reveal">
+    <img class="final-icon" src="/icon.svg" alt="" width="88" height="88">
+    <h2>당신의 차례</h2>
+    <p>친구를 불러 테이블에 앉으세요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#download" data-get>게임 다운로드</a>
+      <a class="btn btn-glass" href="/play/index.html">브라우저에서 플레이</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand" href="/ko/"><img src="/icon.svg" alt="" width="26" height="26"><span class="wordmark"><b>TURN</b><i>CLASH</i></span></a>
+    <p class="foot-copy">© 2026 LUX Company</p>
+    <p id="foot-version">테스트 버전 10.6.2</p>
+  </div>
+  <nav class="foot-langs" aria-label="언어">
+    <a href="/" hreflang="uk" lang="uk" data-lang="uk">Українська</a>
+    <a href="/en/" hreflang="en" lang="en" data-lang="en">English</a>
+    <a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+    <a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a>
+    <a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+    <a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+    <a href="/pt/" hreflang="pt" lang="pt-BR" data-lang="pt">Português</a>
+    <a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+    <a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+    <a href="/ko/" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a>
+    <a href="/zh/" hreflang="zh" lang="zh-CN" data-lang="zh">简体中文</a>
+    <a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a>
+  </nav>
+</footer>
+
+<div class="pick rules-modal" id="rules-modal" hidden>
+  <div class="pick-bg" data-close></div>
+  <div class="rules-box" role="dialog" aria-modal="true">
+    <button class="rules-x" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="rules-scroll" id="rules-slot"></div>
+  </div>
+</div>
+<div class="rules-store">
+<section class="rules" id="rules-sea" hidden aria-labelledby="rules-sea-h">
+  <header class="rules-head">
+    <img src="/img/sea.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">규칙</p>
+      <h2 id="rules-sea-h">해전 게임</h2>
+      <p>두 명의 제독, 숨겨진 두 함대. 내 판에 배를 배치하고 번갈아 보이지 않는 곳에 포격해 상대 함대를 먼저 찾아 격침하세요.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>목표</h4><ul><li>10대의 적의 배를 먼저 던져라.</li><li>당신의 함대는 눈에 띄고, 숨겨진 적의 선박을 찾기 위해 화재 샷.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>준비</h4><ul><li>함대 : 길이 4개, 길이 3개, 길이가 2개, 길이는 1개의 4개를 가진 배.</li><li>배를 수평 또는 수직으로 배치합니다.</li><li>배 사이에 1 평방의 거리를 남겨 두고, 심지어 다이아고로.</li></ul></div><figure><img src="/img/rules/sea_fleet_en.png" alt="법적 함대 : 붉은 광장은 금지되어 있습니다." loading="lazy"><figcaption>법적 함대 : 붉은 광장은 금지되어 있습니다.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>첫 수</h4><ul><li>먼저 컴퓨터에 불을 붙이기 시작합니다.</li><li>온라인으로, 게임은 우연히 선택하고 첫 번째 플레이어를 발표합니다.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>이동과 행동</h4><ul><li>적의 네트워크에 1 평방을 선택하십시오.</li><li>다시 불을 쏘고 한 번의 히트가 끝나면 엉덩이가 당신의 회전을 끝냅니다.</li><li>한 번의 타격 후, 같은 행 또는 열을 따라 인근 평면을 시도하십시오.</li></ul></div><figure><img src="/img/rules/sea_shots_en.png" alt="2개의 히트가 배의 방향을 나타내고, 끝을 시도해 보세요." loading="lazy"><figcaption>2개의 히트가 배의 방향을 나타내고, 끝을 시도해 보세요.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>특수 상황</h4><ul><li>배가 녹을 때, 그것 주위의 빈 평방은 자동으로 표시됩니다.</li><li>고급 모드에서 각 플레이어는 전투 전에 하나의 광산을 배치하고 각 무기를 한 번 사용할 수 있습니다.</li><li>샐보가 3×3 영역을 공격하고, 레이더가 그곳에 있는 무한한 부분을 계산하고, 토르페도가 첫 배로 여행하고, 공기 공격이 한 줄에 있는 4개 평방을 공격한다.</li><li>적의 광산을 쏘는 것은 당신의 선박 중 하나를 손상시킵니다. 토르페도와 폭탄은 광산을 안전하게 파괴합니다.</li></ul></div><figure><img src="/img/rules/sea_sunk_en.png" alt="파괴자는 떨어졌습니다. 근처 광장은 자동으로 표시됩니다." loading="lazy"><figcaption>파괴자는 떨어졌습니다. 근처 광장은 자동으로 표시됩니다.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>게임 종료</h4><ul><li>첫 번째 플레이어는 적의 전체 함대를 굴복하는 승리.</li><li>패스 메뉴에서 항복하여 상대에게 승리를 주십시오.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>올바른 수</h4><ul><li>그들 사이에 빈 줄을 가진 전투선 아래에 크루저를 넣어.</li><li>이것은 배가 접촉하지 않기 때문에 합법적입니다.</li></ul></div><figure><img src="/img/rules/sea_ok_en.png" alt="올바른 수" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>흔한 실수</h4><ul><li>파괴자는 전투선을 다이아고적으로 만지게 된다.</li><li>게임은이 위치를 거부하고 붉은 색으로 평면을 표시합니다.</li></ul></div><figure><img src="/img/rules/sea_bad_en.png" alt="흔한 실수" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>게임 다운로드</a>
+    <a class="btn btn-glass" href="/play/index.html">브라우저에서 플레이</a>
+  </div>
+</section>
+<section class="rules" id="rules-durak" hidden aria-labelledby="rules-durak-h">
+  <header class="rules-head">
+    <img src="/img/durak.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">규칙</p>
+      <h2 id="rules-durak-h">두락</h2>
+      <p>옛 소련 지역에서 가장 인기 있는 카드 게임. 막고, 카드를 더 내고, 손패를 털어 내세요. 마지막까지 카드를 들고 있는 사람이 두라크, 즉 바보예요.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>목표</h4><ul><li>모든 카드를 제거하십시오.</li><li>마지막 카드를 맡은 선수가 패배한다.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>준비</h4><ul><li>게임 전에 24, 36 또는 52 카드의 덮개를 선택합니다.</li><li>플레이어 당 6 카드를 할인합니다.마지막 카드는 얼굴을 맞추고 트럼프 옷을 결정합니다.</li></ul></div><figure><img src="/img/rules/durak_deal_en.png" alt="트럼프 카드는 덮개 아래에 있습니다.모든 플레이어는 6 개의 카드를 가지고 있습니다." loading="lazy"><figcaption>트럼프 카드는 덮개 아래에 있습니다.모든 플레이어는 6 개의 카드를 가지고 있습니다.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>첫 수</h4><ul><li>가장 낮은 트럼프를 가진 선수가 시작됩니다.</li><li>게임 설정에서 우연한 첫 번째 플레이어를 선택할 수 있습니다.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>이동과 행동</h4><ul><li>공격자는 카드를 재생합니다.방어자는 그것을 이길 필요가 있습니다.</li><li>같은 옷이나 트럼프의 더 높은 카드를 사용하십시오.더 높은 트럼프만이 트럼프를 때립니다.</li><li>테이블에 순위와 일치하는 카드를 추가합니다.공격은 6 카드와 방어자의 손에있는 카드의 수로 제한됩니다.</li><li>성공적인 방어 후에, 카드를 벗어나 방어자가 공격을 허용합니다.그렇지 않으면 방어자는 모든 카드를 가져 가서 스키프를 타고 있습니다.</li></ul></div><figure><img src="/img/rules/durak_beats_en.png" alt="상당히 강조된 카드는 9개의 심장을 이길 수 있다." loading="lazy"><figcaption>상당히 강조된 카드는 9개의 심장을 이길 수 있다.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>특수 상황</h4><ul><li>각 라운드 후, 각각 6 카드까지 끌어 내고 공격자는 첫 번째를 끌고 방어자는 마지막을 끌어 들이고.</li><li>전송 모드에서, 공격을 다음 플레이어로 전달하기 위해 같은 순위의 카드를 재생합니다.</li><li>첫 번째 공격을 5 카드로 제한할 수 있습니다.</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>게임 종료</h4><ul><li>덮개가 텅 비어있을 때, 플레이어는 카드에서 벗어나 게임을 떠난다.</li><li>마지막까지 카드를 가진 사람이 집니다. 두 사람의 카드가 동시에 떨어지면 무승부입니다.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>올바른 수</h4><ul><li>으뜸패는 다이아몬드입니다. 하트 9가 놓여 있습니다.</li><li>하트 퀸은 하트 9를 이깁니다.</li></ul></div><figure><img src="/img/rules/durak_ok_en.png" alt="올바른 수" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>흔한 실수</h4><ul><li>스페이드 킹은 하트 9를 이길 수 없습니다.</li><li>더 높은 하트나 으뜸패가 필요합니다.</li></ul></div><figure><img src="/img/rules/durak_bad_en.png" alt="흔한 실수" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>게임 다운로드</a>
+    <a class="btn btn-glass" href="/play/index.html">브라우저에서 플레이</a>
+  </div>
+</section>
+<section class="rules" id="rules-checkers" hidden aria-labelledby="rules-checkers-h">
+  <header class="rules-head">
+    <img src="/img/checkers.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">규칙</p>
+      <h2 id="rules-checkers-h">체커</h2>
+      <p>체스판에서 하는 오래된 게임. 말은 대각선으로 움직이고 상대를 뛰어넘어 잡으며, 끝까지 가면 킹이 돼요.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>목표</h4><ul><li>적의 모든 조각을 잡거나 적의 모든 움직임을 차단합니다.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>준비</h4><ul><li>러시아 체크에서 각 플레이어는 가장 가까운 3 줄의 어두운 평면에 12 조각을 가지고 있습니다.</li><li>다른 옵션은 국제, 브라질, 영어, 이탈리아, 스페인어, 터키어 및 손실 체커를 포함합니다.</li></ul></div><figure><img src="/img/rules/ck_start.png" alt="러시아 체크에 대한 초기 위치." loading="lazy"><figcaption>러시아 체크에 대한 초기 위치.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>첫 수</h4><ul><li>흰색이 먼저 움직인다.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>이동과 행동</h4><ul><li>1개의 쿼터를 진단으로 앞으로 움직이십시오.</li><li>그것을 넘어 빈 평방으로 적의 조각을 뛰어 넘어.당신은 앞으로 또는 뒤로 잡을 수 있습니다.</li><li>가능한 한 언제든지 같은 조각으로 계속 캡처하십시오.</li></ul></div><figure><img src="/img/rules/ck_chain.png" alt="한 조각은 한 회로에 두 번 잡는다." loading="lazy"><figcaption>한 조각은 한 회로에 두 번 잡는다.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>특수 상황</h4><ul><li>캡처는 장애가 없는 경우에는 필수입니다.</li><li>마지막 순서에 도달하는 조각은 왕이되고 모든 거리를 다이아고로 움직일 수 있습니다.</li><li>게임은 15 연속 움직임 후 캡처없이 왕만 사용하여 두 측면에서 끝납니다.</li></ul></div><figure><img src="/img/rules/ck_king.png" alt="왕은 모든 거리를 다이아고로 움직인다." loading="lazy"><figcaption>왕은 모든 거리를 다이아고로 움직인다.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>게임 종료</h4><ul><li>법적 움직임이 없는 플레이어는 손실을 잃지 않습니다.</li><li>패배 체커에서, 조각이 없거나 움직이지 않는 첫 번째 플레이어가 승리합니다.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>올바른 수</h4><ul><li>백인은 c3에서 d4에있는 조각을 잡을 수 있습니다.</li><li>캡처는 필수입니다. c3에서 d4에서 e5로 점프합니다.</li></ul></div><figure><img src="/img/rules/ck_ok.png" alt="올바른 수" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>흔한 실수</h4><ul><li>G3 - H4 움직임은 캡처가 사용할 수있을 때 불법입니다.</li><li>게임은 당신이 잡아야한다는 것을 나타냅니다.</li></ul></div><figure><img src="/img/rules/ck_bad.png" alt="흔한 실수" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>게임 다운로드</a>
+    <a class="btn btn-glass" href="/play/index.html">브라우저에서 플레이</a>
+  </div>
+</section>
+<section class="rules" id="rules-nardy" hidden aria-labelledby="rules-nardy-h">
+  <header class="rules-head">
+    <img src="/img/nardy.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">규칙</p>
+      <h2 id="rules-nardy-h">나르디</h2>
+      <p>세계에서 가장 오래된 게임 중 하나. 주사위와 말 15개로 집까지 가는 경주예요. 주사위는 운이 굴리지만, 이기는 건 그걸 가장 잘 쓰는 사람이에요.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rv-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-rv="long">롱 나르디</button><button type="button" role="tab" aria-selected="false" data-rv="short">숏 나르디 (백개먼)</button></div><div class="rv" data-rv="long"><div class="rule"><div class="rule-txt"><h4>목표</h4><ul><li>15 조각 모두 집으로 가져 가서 먼저 보드에서 제거하십시오.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>준비</h4><ul><li>각 플레이어는 한 점에서 15 조각으로 시작합니다.</li><li>두 선수는 출발점에서 집으로 동일한 방향으로 이동합니다.</li></ul></div><figure><img src="/img/rules/nr_start_long.png" alt="시작 위치를 둔다." loading="lazy"><figcaption>시작 위치를 둔다.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>첫 수</h4><ul><li>각 플레이어는 한 명이 죽는다.더 높은 숫자는 첫 번째 라운드를 이긴다.</li><li>그 플레이어는 첫 번째 움직임을 위해 두 개의 롤을 던집니다.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>이동과 행동</h4><ul><li>각 숫자는 별도의 움직임을 제공합니다. 한 조각을 두 번 또는 두 개의 다른 조각으로 이동합니다.</li><li>두 개의 동일한 숫자는 4 개의 움직임을 제공합니다.</li><li>두 개의 숫자를 사용하면 가능한 경우 사용하십시오.만 하나만 사용할 수 있다면 가능한 경우 더 높은 숫자를 사용할 수 있습니다.</li></ul></div><figure><img src="/img/rules/nr_steps_long.png" alt="둥지는 중앙 바에 있습니다.주차는 가능한 목적지를 보여줍니다." loading="lazy"><figcaption>둥지는 중앙 바에 있습니다.주차는 가능한 목적지를 보여줍니다.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>특수 상황</h4><ul><li>캡처가 없습니다.당신은 상대가 점령 한 어느 지점에 착륙 할 수 없습니다.</li><li>시작점에서 한 조각만 움직이십시오. 6-6, 4-4 또는 3-3의 첫 번째 롤에서 두 개를 움직일 수 있습니다.</li><li>당신은 이미 차단을 앞두고 적의 조각이없는 한 연속 6 포인트를 차단 할 수 없습니다.</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>게임 종료</h4><ul><li>모든 조각이 집에있을 때, 정확한 롤 또는 더 높은 숫자로 그들을 제거하십시오.</li><li>우승을 위해 모든 조각을 제거합니다. 상대가 하나를 제거하지 않은 경우 승자는 두 배로 계산됩니다.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>올바른 수</h4><ul><li>첫 번째 롤은 6과 5입니다.</li><li>1개를 시작점에서 6개로 옮기고 5개로 움직이십시오.</li></ul></div><figure><img src="/img/rules/nr_ok_long.png" alt="올바른 수" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>흔한 실수</h4><ul><li>출발점에서 2개를 6과 5로 옮길 수 없습니다.</li><li>게임은 두 번째 조각을 차단합니다.</li></ul></div><figure><img src="/img/rules/nr_bad_long.png" alt="흔한 실수" loading="lazy"></figure></div></div><div class="rv" data-rv="short" hidden><div class="rule"><div class="rule-txt"><h4>목표</h4><ul><li>15 조각 모두 집으로 가져 가서 먼저 보드에서 제거하십시오.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>준비</h4><ul><li>각 플레이어는 2, 5, 3 및 5 조각의 그룹으로 4 점으로 시작됩니다.</li><li>플레이어는 자신의 홈 보드에 맞는 방향으로 이동합니다.</li></ul></div><figure><img src="/img/rules/nr_start_short.png" alt="시작 위치를 둔다." loading="lazy"><figcaption>시작 위치를 둔다.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>첫 수</h4><ul><li>각 플레이어는 한 명이 죽는다.더 높은 숫자는 첫 번째 라운드를 이긴다.</li><li>두 개의 열쇠는 첫 번째 움직임을 결정합니다.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>이동과 행동</h4><ul><li>각 숫자는 별도의 움직임을 제공합니다. 한 조각을 두 번 또는 두 개의 다른 조각으로 이동합니다.</li><li>두 개의 동일한 숫자는 4 개의 움직임을 제공합니다.</li><li>두 개의 숫자를 사용하면 가능한 경우 사용하십시오.만 하나만 사용할 수 있다면 가능한 경우 더 높은 숫자를 사용할 수 있습니다.</li></ul></div><figure><img src="/img/rules/nr_steps_short.png" alt="둥지는 중앙 바에 있습니다.주차는 가능한 목적지를 보여줍니다." loading="lazy"><figcaption>둥지는 중앙 바에 있습니다.주차는 가능한 목적지를 보여줍니다.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>특수 상황</h4><ul><li>한 개의 적 조각에 착륙하면 중앙 바에 보냅니다.</li><li>다른 조각을 움직이기 전에 재생하기 위해 캡처 된 조각을 반환합니다.</li><li>두 개 이상의 적 조각이있는 포인트가 차단됩니다.</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>게임 종료</h4><ul><li>모든 조각이 집에있을 때, 정확한 롤 또는 더 높은 숫자로 그들을 제거하십시오.</li><li>승리는 상대가 조각을 제거하지 않은 경우 두 배로 계산됩니다.그것은 적 조각이 바 또는 집 보드에 남아있는 경우에 세 배로 계정됩니다.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>올바른 수</h4><ul><li>다섯째, 셋째, 흑인은 한 쪽으로 앉아있다.</li><li>백인은 3 점을 움직이고 검은 조각을 바에 보냅니다.</li></ul></div><figure><img src="/img/rules/nr_ok_short.png" alt="올바른 수" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>흔한 실수</h4><ul><li>5점을 움직일 수 없으므로 4개의 검은 조각이 목적지를 차지합니다.</li><li>2개 이상의 적 조각이 한 점을 차단합니다.</li></ul></div><figure><img src="/img/rules/nr_bad_short.png" alt="흔한 실수" loading="lazy"></figure></div></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>게임 다운로드</a>
+    <a class="btn btn-glass" href="/play/index.html">브라우저에서 플레이</a>
+  </div>
+</section>
+<section class="rules" id="rules-chess" hidden aria-labelledby="rules-chess-h">
+  <header class="rules-head">
+    <img src="/img/chess.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">규칙</p>
+      <h2 id="rules-chess-h">체스</h2>
+      <p>운이 전혀 없는 게임. 16개 기물로 된 두 군대와 하나의 목표, 상대 킹을 체크메이트하세요.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>목표</h4><ul><li>상대 킹을 체크메이트하세요.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>준비</h4><ul><li>각 플레이어는 16 개의 조각으로 시작됩니다 : 왕, 여왕, 두 개의 뿔, 두 개는 주교, 두 개은 기사와 8 개의  ⁇ .</li><li>보드를 왼쪽 아래에 가벼운 평방으로 놓으십시오.</li></ul></div><figure><img src="/img/rules/ch_start.png" alt="시작 위치를 둔다." loading="lazy"><figcaption>시작 위치를 둔다.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>첫 수</h4><ul><li>흰색은 시작하고 플레이어는 변환 회전.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>이동과 행동</h4><ul><li>왕은 어떤 방향으로든 한 평방을 움직이고, 여왕은 어떤 거리를 직선 또는 다이아고로 움직인다.</li><li>룩은 가로와 세로로, 비숍은 대각선으로 움직입니다.</li><li>나이트는 L자로 이동하며 다른 기물을 뛰어넘습니다.</li><li>파우드는 출발 위치에서 1 또는 2 평방을 앞서 납치합니다.</li></ul></div><figure><img src="/img/rules/ch_knight.png" alt="기사에는 여기에 8 개의 움직임이 있으며, 1 개의 캡처를 포함합니다." loading="lazy"><figcaption>기사에는 여기에 8 개의 움직임이 있으며, 1 개의 캡처를 포함합니다.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>특수 상황</h4><ul><li>벽돌을 쌓을 때, 왕은 두 개의 쿼드를 벽돌로 옮기고, 벽돌은 왕의 반대편으로 옮겨진다.</li><li>적이 당신보다 단지 2 평방을 앞서 움직인 경우, 당신은 즉시 그것을 잡을 수 있습니다 그것은 단지 하나를 앞서 갔다.</li><li>마지막 순서에 도달하는  ⁇ 을 승진하는 것은 여왕, 뿔, 주교 또는 기사.</li><li>왕이 체크 중인 경우 공격을 차단하고, 왕을 옮기거나, 공격자를 잡으십시오.</li></ul></div><figure><img src="/img/rules/ch_ep.png" alt="블랙은 d7에서 d5로 이동했습니다.e5의 파운드는 통과로 캡처됩니다." loading="lazy"><figcaption>블랙은 d7에서 d5로 이동했습니다.e5의 파운드는 통과로 캡처됩니다.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>게임 종료</h4><ul><li>체크메이트는 왕이 체크를 피할 수 없을 때 게임을 이길 수 있습니다.</li><li>흔들림 후에 흔들리는 것은 50개의 움직임이 캡처 또는 꼬리 움직이는 것이 아니며, 3개의 움이 흔들리거나 체크 동료를 위한 부족한 물질이 있는 경우가 있다.</li><li>시간에 게임에서 당신은 당신의 시간이 흘러 나올 때 당신을 잃을 수 있습니다.</li></ul></div><figure><img src="/img/rules/ch_mate.png" alt="체크메이트: 왕의 자신의 잔디가 그의 탈출을 막는다." loading="lazy"><figcaption>체크메이트: 왕의 자신의 잔디가 그의 탈출을 막는다.</figcaption></figure></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>올바른 수</h4><ul><li>왕도 돌도 움직이지 않았고 길은 밝고 왕은 길을 따라 안전하다.</li><li>캐슬링으로 킹은 e1에서 g1으로, 룩은 f1으로 이동합니다.</li></ul></div><figure><img src="/img/rules/ch_ok.png" alt="올바른 수" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>흔한 실수</h4><ul><li>e2의 나이트가 e8의 룩으로부터 킹을 지킵니다.</li><li>나이트를 움직이면 내 킹이 체크를 받습니다.</li></ul></div><figure><img src="/img/rules/ch_bad.png" alt="흔한 실수" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>게임 다운로드</a>
+    <a class="btn btn-glass" href="/play/index.html">브라우저에서 플레이</a>
+  </div>
+</section>
+</div>
+
+<div class="pick" id="mac-pick" hidden>
+  <div class="pick-bg" data-close></div>
+  <div class="pick-box" role="dialog" aria-modal="true" aria-labelledby="mac-pick-h">
+    <h3 id="mac-pick-h">Mac에 어떻게 설치할까요?</h3>
+    <a class="pick-opt" id="mac-pick-tf" href="#">
+      <span class="pick-ico ico-c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2 3 2 6 0 9-2-3-2-6 0-9Z"/><path d="M12 12c3 2 6 2 9 0-3-2-6-2-9 0ZM12 12c-3 2-6 2-9 0 3-2 6-2 9 0ZM12 12c2 3 2 6 0 9-2-3-2-6 0-9Z"/></svg></span>
+      <span class="pick-txt"><b>TestFlight로</b><span>테스터를 위한 Apple 앱입니다. 가장 쉽고, 새 버전도 한 번에 설치됩니다.</span></span>
+      <svg class="pick-go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
+    <a class="pick-opt" id="mac-pick-zip" href="#">
+      <span class="pick-ico ico-o"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg></span>
+      <span class="pick-txt"><b>ZIP 파일</b><span>TestFlight 없이 내려받아 실행합니다. 새 버전은 직접 내려받아야 합니다.</span></span>
+      <svg class="pick-go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
+    <button class="pick-cancel" type="button" data-close>취소</button>
+  </div>
+</div>
+
+<script src="/navigation.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

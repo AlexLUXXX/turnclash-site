@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Turnclash — морський бій, дурак, шашки, нарди і шахи онлайн з друзями в 3D</title>
+<meta name="description" content="Грайте в морський бій, дурака, шашки, нарди і шахи онлайн з друзями або з комп&#x27;ютером. Справжнє 3D, голосовий чат, кімнати за кодом, без реклами. На iPhone, Android, Mac, Windows і в браузері.">
+<link rel="canonical" href="https://turnclash.com/">
+<link rel="alternate" hreflang="uk" href="https://turnclash.com/">
+<link rel="alternate" hreflang="en" href="https://turnclash.com/en/">
+<link rel="alternate" hreflang="de" href="https://turnclash.com/de/">
+<link rel="alternate" hreflang="es" href="https://turnclash.com/es/">
+<link rel="alternate" hreflang="fr" href="https://turnclash.com/fr/">
+<link rel="alternate" hreflang="pl" href="https://turnclash.com/pl/">
+<link rel="alternate" hreflang="pt" href="https://turnclash.com/pt/">
+<link rel="alternate" hreflang="tr" href="https://turnclash.com/tr/">
+<link rel="alternate" hreflang="ja" href="https://turnclash.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://turnclash.com/ko/">
+<link rel="alternate" hreflang="zh" href="https://turnclash.com/zh/">
+<link rel="alternate" hreflang="ru" href="https://turnclash.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://turnclash.com/en/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070d">
+<meta property="og:site_name" content="Turnclash">
+<meta property="og:title" content="Turnclash — настільні ігри онлайн з друзями в 3D">
+<meta property="og:description" content="Морський бій, дурак, шашки, нарди і шахи. Грайте з друзями з голосом і чатом або з комп&#x27;ютером. Без реклами.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://turnclash.com/">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://turnclash.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://turnclash.com/img/share.jpg">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "VideoGame", "name": "Turnclash", "url": "https://turnclash.com/", "image": "https://turnclash.com/img/share.jpg", "inLanguage": "uk", "description": "Класичні настільні ігри в 3D: морський бій, дурак, шашки, нарди і шахи. Гра з друзями онлайн з голосом і чатом або з комп'ютером.", "genre": ["Настільна гра", "Карткова гра", "Стратегія"], "gamePlatform": ["iOS", "Android", "macOS", "Windows", "Web browser"], "applicationCategory": "GameApplication", "operatingSystem": "iOS, Android, macOS, Windows, Web", "playMode": ["SinglePlayer", "MultiPlayer"], "author": {"@type": "Organization", "name": "LUX Company"}, "publisher": {"@type": "Organization", "name": "LUX Company"}}, {"@context": "https://schema.org", "@type": "WebSite", "name": "Turnclash", "url": "https://turnclash.com/", "inLanguage": "uk"}]</script>
+<script>window.TC = {"version_word": "Тестова версія", "from_word": "від", "soon": "Скоро", "tf_open": "Відкрити в TestFlight", "fb_short": "Напишіть кілька слів про те, що сталося.", "fb_sending": "Надсилаємо…", "fb_ok": "Дякуємо! Відгук отримано.", "fb_err": "Не вдалося надіслати. Перевірте інтернет і спробуйте ще раз.", "fb_mail": "Відкриваємо пошту — залишилось натиснути «Надіслати».", "fb_later": "Прийом відгуків запрацює найближчим часом.", "fb_k1": "Помилка", "fb_k2": "Ідея", "fb_k3": "Інше", "lang": "uk", "langs": {"uk": {"path": "/", "hint": "Сайт українською", "tag": "uk"}, "en": {"path": "/en/", "hint": "View this site in English", "tag": "en"}, "de": {"path": "/de/", "hint": "Diese Seite auf Deutsch", "tag": "de"}, "es": {"path": "/es/", "hint": "Ver este sitio en español", "tag": "es"}, "fr": {"path": "/fr/", "hint": "Voir ce site en français", "tag": "fr"}, "pl": {"path": "/pl/", "hint": "Zobacz stronę po polsku", "tag": "pl"}, "pt": {"path": "/pt/", "hint": "Ver este site em português", "tag": "pt-br"}, "tr": {"path": "/tr/", "hint": "Bu siteyi Türkçe gör", "tag": "tr"}, "ja": {"path": "/ja/", "hint": "日本語で表示", "tag": "ja"}, "ko": {"path": "/ko/", "hint": "한국어로 보기", "tag": "ko"}, "zh": {"path": "/zh/", "hint": "查看简体中文版", "tag": "zh-cn"}, "ru": {"path": "/ru/", "hint": "Сайт на русском", "tag": "ru"}}};
+/* Мова: сайт сам відкриває сторінку мовою браузера, а вибір із меню запам'ятовує. Пошукових роботів не перекидаємо. */
+(function (T) {
+  try {
+    if (T.lang !== "uk" || /bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent)) return;
+    // Повернення зі сторінки гри має зберегти обрану мову й розділ.
+    if (document.referrer && new URL(document.referrer).origin === location.origin) return;
+    var saved = localStorage.getItem("tc-lang");
+    var want = saved && T.langs[saved] ? saved : "";
+    if (!want) {
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+      for (var i = 0; i < prefs.length && !want; i++) {
+        var two = String(prefs[i]).toLowerCase().slice(0, 2);
+        if (T.langs[two]) want = two;
+        else if (two === "be") want = "uk";
+      }
+      if (!want) want = "en";
+    }
+    if (want === T.lang || sessionStorage.getItem("tc-lang-jump")) return;
+    sessionStorage.setItem("tc-lang-jump", "1");
+    location.replace(T.langs[want].path + location.hash);
+  } catch (e) {}
+})(window.TC);
+</script>
+</head>
+<body>
+<!-- Згенеровано tools/site/build_site.py. Правити там, не тут. -->
+
+<div class="bg" aria-hidden="true">
+  <div class="bg-glow bg-glow-c"></div>
+  <div class="bg-glow bg-glow-o"></div>
+  <div class="bg-floor"></div>
+  <div class="bg-grain"></div>
+</div>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="/" aria-label="Turnclash">
+      <img src="/icon.svg" alt="" width="34" height="34">
+      <span class="wordmark"><b>TURN</b><i>CLASH</i></span>
+    </a>
+    <nav class="nav">
+      <a href="#games">Ігри</a>
+      <a href="#features">Можливості</a>
+      <a href="#download">Встановити</a>
+      <a href="#feedback">Відгук</a>
+    </nav>
+    <details class="lang">
+      <summary aria-label="Мова"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span>UA</span></summary>
+      <div class="lang-menu">
+        <a href="/" hreflang="uk" lang="uk" data-lang="uk" aria-current="true">Українська</a>
+        <a href="/en/" hreflang="en" lang="en" data-lang="en">English</a>
+        <a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+        <a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a>
+        <a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+        <a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+        <a href="/pt/" hreflang="pt" lang="pt-BR" data-lang="pt">Português</a>
+        <a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+        <a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+        <a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
+        <a href="/zh/" hreflang="zh" lang="zh-CN" data-lang="zh">简体中文</a>
+        <a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+
+  <!-- Перший екран: два промені назустріч, як у заставці гри -->
+  <section class="hero">
+    <div class="beams" aria-hidden="true">
+      <span class="beam beam-c"></span>
+      <span class="beam beam-o"></span>
+      <span class="flash"></span>
+    </div>
+
+    <div class="hero-in">
+      <div class="hero-text">
+        <a class="beta reveal" href="#beta"><span class="beta-tag">Тест</span><span id="version">Тестова версія 10.6.2</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+        <p class="eyebrow reveal"><span class="dot"></span>Класичні ігри · Живе 3D · Друзі поруч</p>
+        <h1 class="reveal">
+          <span class="h1-turn">Сідай за стіл.</span>
+          <span class="h1-clash">Друзі вже тут.</span>
+        </h1>
+        <p class="lead reveal">Морський бій, Дурак, Шашки, Нарди, Шахи — у справжньому 3D, з комп&#x27;ютером або з друзями. Голос, чат, кімнати за кодом і чесна гра без реклами.</p>
+        <div class="actions reveal">
+          <a class="btn btn-primary" href="#download" data-get>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg>
+            Завантажити гру
+          </a>
+          <a class="btn btn-glass" href="/play/index.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+            Грати в браузері
+          </a>
+        </div>
+        <p class="first-run reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Перший запуск у браузері може тривати до хвилини — гра завантажується один раз.</p>
+        <ul class="platforms reveal">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>iPhone</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="2.5" width="15" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>iPad</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17V11a7 7 0 0 1 14 0v6z"/><path d="M8 5.5 6.6 3.5M16 5.5l1.4-2"/><circle cx="9.3" cy="10.5" r=".7"/><circle cx="14.7" cy="10.5" r=".7"/><path d="M5 13.5h14"/></svg>Android</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="11.5" rx="2"/><path d="M2 19.5h20"/></svg>Mac</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.6 10.5 4.6v6.9h-7zM12.5 4.3l8-1.1v8.3h-8zM3.5 12.5h7v6.9l-7-1zM12.5 12.5h8v8.3l-8-1.1z"/></svg>Windows</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c-2.3 0-3.6 1.9-3.6 4.4 0 1.5-.4 2.6-1.4 4-1.3 1.8-2.4 3.7-2.4 5.9 0 .9.3 1.6.8 2.1L8 20.8c1.2.5 2.6.7 4 .7s2.8-.2 4-.7l2.6-1.6c.5-.5.8-1.2.8-2.1 0-2.2-1.1-4.1-2.4-5.9-1-1.4-1.4-2.5-1.4-4 0-2.5-1.3-4.4-3.6-4.4Z"/><circle cx="10.6" cy="7.4" r=".6"/><circle cx="13.4" cy="7.4" r=".6"/><path d="M10.9 9.4 12 10.2l1.1-.8"/></svg>Linux</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z"/></svg>Браузер</li>
+        </ul>
+      </div>
+
+      <div class="fan" aria-hidden="true">
+        <div class="fan-card" style="--i:0"><img src="/img/durak.jpg" alt=""></div>
+        <div class="fan-card" style="--i:1"><img src="/img/checkers.jpg" alt=""></div>
+        <div class="fan-card" style="--i:2"><img src="/img/sea.jpg" alt=""></div>
+        <div class="fan-card" style="--i:3"><img src="/img/chess.jpg" alt=""></div>
+        <div class="fan-card" style="--i:4"><img src="/img/nardy.jpg" alt=""></div>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#games" aria-label="Гортати далі"><span></span></a>
+  </section>
+
+  <!-- Ігри -->
+  <section class="section" id="games">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Ігри</p>
+      <h2>Кожна гра — <em>свій стіл</em></h2>
+      <p class="sec-lead">Кожну гру зроблено окремо: своє освітлення, свої дошки й фігури, свої правила. У кожній є 3D і 2D, комп&#x27;ютер різної сили, таймер і гра з друзями. Нові ігри додаються з оновленнями.</p>
+    </div>
+
+    <div class="games">
+      <article class="game tilt reveal" style="--acc:#52adff">
+        <img src="/img/sea.jpg" alt="Морський бій у 3D: кораблі на сітці посеред вечірнього моря" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13"/><path d="M12 4.5 18 14h-6z"/><path d="M12 7 7.5 14H12"/><path d="M3.5 17h17l-2.2 3.5H5.7z"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/sea/">Морський бій</a></h3>
+          <button type="button" class="game-more" data-game="sea" aria-haspopup="dialog" aria-label="Морський бій — Як грати">Як грати<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#ff6b6b">
+        <img src="/img/durak.jpg" alt="Дурак: карти на зеленому сукні" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="10" height="14" rx="2" transform="rotate(-12 8.5 12)"/><rect x="10.5" y="5" width="10" height="14" rx="2" transform="rotate(10 15.5 12)"/></svg></span>
+        <span class="game-seats" title="2–6"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2–6</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/durak/">Дурак</a></h3>
+          <button type="button" class="game-more" data-game="durak" aria-haspopup="dialog" aria-label="Дурак — Як грати">Як грати<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#ffbd57">
+        <img src="/img/checkers.jpg" alt="Шашки на тривимірній дошці" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="9" rx="7.5" ry="3.2"/><path d="M4.5 9v3.5c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2V9"/><path d="M4.5 12.5V16c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2v-3.5"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/checkers/">Шашки</a></h3>
+          <button type="button" class="game-more" data-game="checkers" aria-haspopup="dialog" aria-label="Шашки — Як грати">Як грати<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#6be699">
+        <img src="/img/nardy.jpg" alt="Нарди: дошка з шашками й кістками" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="10" height="10" rx="2.2" transform="rotate(-10 8 12)"/><rect x="11" y="9" width="10" height="10" rx="2.2" transform="rotate(12 16 14)"/><circle cx="6.3" cy="10.2" r=".9"/><circle cx="9.6" cy="13.6" r=".9"/><circle cx="16" cy="14" r=".9"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/nardy/">Нарди</a></h3>
+          <button type="button" class="game-more" data-game="nardy" aria-haspopup="dialog" aria-label="Нарди — Як грати">Як грати<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#b39aff">
+        <img src="/img/chess.jpg" alt="Шахи: партія на зеленій дошці" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h11"/><path d="M8.5 20c0-3.5 1.4-5.3 3-7l-3.6.6L6.5 11 11 5.5l1-2.5 1.2 2.6c3.2 1.4 4.8 4.8 4.8 9V20"/><circle cx="12.4" cy="8.6" r=".7"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/chess/">Шахи</a></h3>
+          <button type="button" class="game-more" data-game="chess" aria-haspopup="dialog" aria-label="Шахи — Як грати">Як грати<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Можливості -->
+  <section class="section" id="features">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Можливості</p>
+      <h2>Грати разом — <em>як за одним столом</em></h2>
+    </div>
+
+    <div class="bento">
+      <div class="tile tile-wide reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="9" height="13" rx="2"/><rect x="14" y="8" width="7.5" height="11" rx="1.8"/><path d="M6 15h2M16.8 16h2"/></svg></div>
+        <h3>Грають усі з усіма</h3>
+        <p>iPhone проти Android, Mac проти Windows, а друг може приєднатися просто з браузера, нічого не встановлюючи. Голос теж працює між усіма.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></div>
+        <h3>Дзвінки й голос до 8 людей</h3>
+        <p>Дзвоніть другові напряму або збирайтеся в кімнаті друзів — до 8 людей з голосом і чатом. На iPhone дзвінок приходить як звичайний телефонний, навіть коли гра згорнута, а шумодав і захист від луни прибирають зайве.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Дивіться партію друга</h3>
+        <p>Попросіть дозволу — і дивіться наживо, як друг грає: його стіл, його ходи, кожен момент.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.6-2.1-.4-1.2.4-2.4 1.7-2.4H18a3 3 0 0 0 3-3 9 9 0 0 0-9-7.5Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="8" r="1"/></svg></div>
+        <h3>Свій стиль</h3>
+        <p>Стікери з героями гри, щоб підколоти суперника, і теми оформлення від темних до світлих. Атмосфера столу змінюється разом із часом доби.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg></div>
+        <h3>Грайте без інтернету</h3>
+        <p>Удома на одній Wi-Fi можна грати вдвох, навіть коли інтернету немає.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5 12 21l9-4.5"/></svg></div>
+        <h3>Справжнє 3D і чистий 2D</h3>
+        <p>Світло, тіні й матеріали, як у великих іграх. Хочете простіше — перемкніть на 2D будь-коли, навіть посеред партії.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><circle cx="17.5" cy="17.5" r="3.5"/></svg></div>
+        <h3>Глибина кожної гри</h3>
+        <p>8 видів шашок. Дурак на 24, 36 чи 52 карти до 6 гравців. Морський бій з арсеналом зброї і мінами.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h6"/></svg></div>
+        <h3>Лобі й кімнати за кодом</h3>
+        <p>Швидка гра, запрошення друзів і кімнати, куди заходять за кодом.</p>
+      </div>
+      <div class="tile tile-full tile-accent reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+        <h3>Чесна гра</h3>
+        <p>Без реклами, без квестів і без бойових пропусків. Лише гра — і ті, з ким ви граєте.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Встановити -->
+  <section class="section" id="download">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Встановити</p>
+      <h2>На будь-якому <em>вашому пристрої</em></h2>
+      <p class="sec-lead">Друзі на iPhone, Android, Mac і Windows грають разом в одних кімнатах.</p>
+    </div>
+
+    <div class="beta-note reveal" id="beta">
+      <div class="beta-note-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg></div>
+      <div>
+        <h3>Це ще тестова версія</h3>
+        <p>Гра активно розвивається: нові версії виходять часто, а дещо може працювати не ідеально. Перший запуск триває довше, ніж наступні, — гра готується до роботи на вашому пристрої. Оновлюйтесь — і ви першими побачите все нове.</p>
+      </div>
+    </div>
+
+    <div class="get">
+      <div class="plat reveal" id="test">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+        <h3>iPhone і iPad</h3>
+        <p>Через TestFlight від Apple. Спершу встановіть <a href="https://apps.apple.com/app/testflight/id899247664" target="_blank" rel="noopener">TestFlight з App Store</a>.</p>
+        <a class="dl btn btn-primary" id="tf-ios" href="#"><span id="tf-ios-note">Скоро</span></a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M5 17V11a7 7 0 0 1 14 0v6z"/><path d="M8 5.5 6.6 3.5M16 5.5l1.4-2"/><circle cx="9.3" cy="10.5" r=".7"/><circle cx="14.7" cy="10.5" r=".7"/><path d="M5 13.5h14"/></svg></div>
+        <h3>Android</h3>
+        <p>Файл APK. Після завантаження дозвольте встановлення з браузера.</p>
+        <a class="dl btn btn-primary" data-file="Turnclash-Android.apk" href="#">Завантажити APK</a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="11.5" rx="2"/><path d="M2 19.5h20"/></svg></div>
+        <h3>Mac</h3>
+        <p>Найпростіше — через TestFlight. Або архів ZIP, якщо TestFlight не підходить.</p>
+        <a class="dl btn btn-primary" id="tf-mac" href="#"><span id="tf-mac-note">Скоро</span></a>
+        <a class="dl link-sm" data-file="Turnclash-Mac.zip" href="#">Архів ZIP для Mac</a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M3.5 5.6 10.5 4.6v6.9h-7zM12.5 4.3l8-1.1v8.3h-8zM3.5 12.5h7v6.9l-7-1zM12.5 12.5h8v8.3l-8-1.1z"/></svg></div>
+        <h3>Windows</h3>
+        <p>Архів ZIP для 64-бітної Windows. Розпакуйте й запустіть Turnclash.exe.</p>
+        <a class="dl btn btn-primary" data-file="Turnclash-Windows-x64.zip" href="#">Завантажити ZIP</a>
+      </div>
+      <div class="plat plat-soon reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M12 2.8c-2.3 0-3.6 1.9-3.6 4.4 0 1.5-.4 2.6-1.4 4-1.3 1.8-2.4 3.7-2.4 5.9 0 .9.3 1.6.8 2.1L8 20.8c1.2.5 2.6.7 4 .7s2.8-.2 4-.7l2.6-1.6c.5-.5.8-1.2.8-2.1 0-2.2-1.1-4.1-2.4-5.9-1-1.4-1.4-2.5-1.4-4 0-2.5-1.3-4.4-3.6-4.4Z"/><circle cx="10.6" cy="7.4" r=".6"/><circle cx="13.4" cy="7.4" r=".6"/><path d="M10.9 9.4 12 10.2l1.1-.8"/></svg></div>
+        <h3>Linux</h3>
+        <p>Версія для Linux готується. Напишіть у відгуку, якщо чекаєте на неї.</p>
+        <a class="btn btn-glass off" aria-disabled="true">Скоро</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Відгук -->
+  <section class="section" id="feedback">
+    <div class="fb reveal">
+      <div class="fb-text">
+        <p class="eyebrow">Відгук</p>
+        <h2>Допоможіть <em>зробити гру кращою</em></h2>
+        <p class="sec-lead">Знайшли помилку, маєте ідею чи просто хочете сказати, що сподобалось? Кожен відгук читаємо особисто — саме з них з&#x27;являються нові можливості.</p>
+        <ul class="fb-points">
+          <li><span>🐞</span>Помилки й зависання</li>
+          <li><span>💡</span>Ідеї та нові ігри</li>
+          <li><span>❤️</span>Що сподобалось</li>
+        </ul>
+      </div>
+      <form class="fb-form" id="fb-form" novalidate>
+        <div class="fb-kinds" role="radiogroup" aria-label="Про що відгук">
+          <label><input type="radio" name="kind" value="bug" checked><span>Помилка</span></label>
+          <label><input type="radio" name="kind" value="idea"><span>Ідея</span></label>
+          <label><input type="radio" name="kind" value="other"><span>Інше</span></label>
+        </div>
+        <div class="fb-row">
+          <label class="fb-field">
+            <span>Гра</span>
+            <select name="game">
+              <option value="all">Уся гра</option>
+              <option value="sea">Морський бій</option>
+              <option value="durak">Дурак</option>
+              <option value="checkers">Шашки</option>
+              <option value="nardy">Нарди</option>
+              <option value="chess">Шахи</option>
+            </select>
+          </label>
+          <label class="fb-field">
+            <span>Пристрій</span>
+            <select name="device">
+              <option value="ios">iPhone або iPad</option><option value="android">Android</option><option value="mac">Mac</option><option value="windows">Windows</option><option value="web">Браузер</option>
+            </select>
+          </label>
+        </div>
+        <label class="fb-field">
+          <span>Повідомлення</span>
+          <textarea name="text" rows="5" maxlength="3000" placeholder="Що сталося або що б ви хотіли побачити?" required></textarea>
+        </label>
+        <label class="fb-field">
+          <span>Як з вами зв&#x27;язатися <i>(необов&#x27;язково)</i></span>
+          <input name="contact" type="text" maxlength="120" placeholder="Пошта або Telegram (@нік)">
+        </label>
+        <button class="btn btn-primary fb-send" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-6 16-3-7-7-1Z"/></svg>
+          Надіслати відгук
+        </button>
+        <p class="fb-status" id="fb-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Фінал -->
+  <section class="final reveal">
+    <img class="final-icon" src="/icon.svg" alt="" width="88" height="88">
+    <h2>Ваш хід</h2>
+    <p>Покличте друзів і сядьте за стіл.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#download" data-get>Завантажити гру</a>
+      <a class="btn btn-glass" href="/play/index.html">Грати в браузері</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand" href="/"><img src="/icon.svg" alt="" width="26" height="26"><span class="wordmark"><b>TURN</b><i>CLASH</i></span></a>
+    <p class="foot-copy">© 2026 LUX Company</p>
+    <p id="foot-version">Тестова версія 10.6.2</p>
+  </div>
+  <nav class="foot-langs" aria-label="Мова">
+    <a href="/" hreflang="uk" lang="uk" data-lang="uk" aria-current="true">Українська</a>
+    <a href="/en/" hreflang="en" lang="en" data-lang="en">English</a>
+    <a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+    <a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a>
+    <a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+    <a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+    <a href="/pt/" hreflang="pt" lang="pt-BR" data-lang="pt">Português</a>
+    <a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+    <a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+    <a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
+    <a href="/zh/" hreflang="zh" lang="zh-CN" data-lang="zh">简体中文</a>
+    <a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a>
+  </nav>
+</footer>
+
+<div class="pick rules-modal" id="rules-modal" hidden>
+  <div class="pick-bg" data-close></div>
+  <div class="rules-box" role="dialog" aria-modal="true">
+    <button class="rules-x" type="button" data-close aria-label="Закрити"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="rules-scroll" id="rules-slot"></div>
+  </div>
+</div>
+<div class="rules-store">
+<section class="rules" id="rules-sea" hidden aria-labelledby="rules-sea-h">
+  <header class="rules-head">
+    <img src="/img/sea.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Правила</p>
+      <h2 id="rules-sea-h">Морський бій</h2>
+      <p>Двоє адміралів, два приховані флоти. Розставте кораблі на своєму полі й по черзі стріляйте наосліп, щоб першим відшукати й потопити флот суперника.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>Мета</h4><ul><li>Першим потопити всі 10 кораблів суперника.</li><li>Свої кораблі ви бачите, чужі — ні: їх треба знайти пострілами.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Підготовка</h4><ul><li>Флот: 1 лінкор на 4 клітинки, 2 крейсери на 3, 3 есмінці на 2 і 4 катери на 1.</li><li>Кораблі стоять прямо, по рядку чи по стовпчику.</li><li>Кораблі не торкаються один одного навіть кутами: навколо кожного лишається вільна клітинка.</li></ul></div><figure><img src="/img/rules/sea_fleet_uk.png" alt="Повний флот, розставлений за правилами. Червоним — де кораблям стояти не можна." loading="lazy"><figcaption>Повний флот, розставлений за правилами. Червоним — де кораблям стояти не можна.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Перший хід</h4><ul><li>Проти комп&#x27;ютера першим стріляєте ви.</li><li>У грі по мережі, хто стріляє першим, гра вирішує навмання і пише про це.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Ходи й дії</h4><ul><li>Стріляйте по полю суперника: одна клітинка — один постріл.</li><li>Влучили — стріляєте ще раз. Промахнулися — хід переходить до суперника.</li><li>Після влучання стріляйте поруч уздовж ряду: корабель стоїть прямо.</li></ul></div><figure><img src="/img/rules/sea_shots_uk.png" alt="Два влучання поспіль: корабель лежить у цьому ряду. Далі — стріляти по краях." loading="lazy"><figcaption>Два влучання поспіль: корабель лежить у цьому ряду. Далі — стріляти по краях.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Особливі випадки</h4><ul><li>Потопили корабель — клітинки навколо нього позначаються самі: там кораблів бути не може.</li><li>Розширений режим: перед боєм кожен ставить одну міну, а кожну зброю можна використати раз за бій.</li><li>Залп б&#x27;є по квадрату 3×3, радар показує, скільки там цілих палуб, торпеда йде вздовж ряду до першого корабля, авіаудар накриває 4 клітинки в лінію.</li><li>Ваш снаряд влучив у ворожу міну — вибух пошкодить один ваш корабель. Торпеда чи бомба підривають міну без шкоди.</li></ul></div><figure><img src="/img/rules/sea_sunk_uk.png" alt="Есмінець потоплено: клітинки навколо позначено самі." loading="lazy"><figcaption>Есмінець потоплено: клітинки навколо позначено самі.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Кінець партії</h4><ul><li>Перемагає той, хто першим потопив увесь флот суперника.</li><li>Через паузу можна здатися: перемогу отримає суперник.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Правильний хід</h4><ul><li>Лінкор уже стоїть. Крейсер ставимо на рядок нижче через порожню клітинку.</li><li>Кораблі не торкаються, тож так можна.</li></ul></div><figure><img src="/img/rules/sea_ok_uk.png" alt="Правильний хід" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Типова помилка</h4><ul><li>Есмінець торкається лінкора кутом.</li><li>Так поставити не можна: гра не дасть і підсвітить клітинку червоним.</li></ul></div><figure><img src="/img/rules/sea_bad_uk.png" alt="Типова помилка" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Завантажити гру</a>
+    <a class="btn btn-glass" href="/play/index.html">Грати в браузері</a>
+  </div>
+</section>
+<section class="rules" id="rules-durak" hidden aria-labelledby="rules-durak-h">
+  <header class="rules-head">
+    <img src="/img/durak.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Правила</p>
+      <h2 id="rules-durak-h">Дурак</h2>
+      <p>Найпопулярніша карткова гра на просторах колишнього СРСР. Відбивайтеся, підкидайте й позбувайтеся карт — хто лишився з картами останнім, той дурак.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>Мета</h4><ul><li>Позбутися всіх карт.</li><li>Хто останнім лишився з картами, той дурак.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Підготовка</h4><ul><li>Колода на 24, 36 або 52 карти — як обрано перед партією.</li><li>Кожному роздають по 6 карт. Остання карта колоди лежить відкрито й задає козир.</li></ul></div><figure><img src="/img/rules/durak_deal_uk.png" alt="Козир лежить під колодою, у кожного по 6 карт." loading="lazy"><figcaption>Козир лежить під колодою, у кожного по 6 карт.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Перший хід</h4><ul><li>Першим ходить той, у кого найменший козир.</li><li>У налаштуваннях партії можна обрати, щоб перший гравець визначався навмання.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Ходи й дії</h4><ul><li>Хто ходить, кладе карту. Суперник має її побити.</li><li>Побити можна старшою картою тієї ж масті або будь-яким козирем. Козир б&#x27;ється лише старшим козирем.</li><li>Поки бій іде, можна підкидати карти того ж значення, що вже лежать на столі: не більше 6 і не більше, ніж карт у того, хто відбивається.</li><li>Відбився — «Бито»: карти йдуть з гри, і ходить той, хто відбивався. Не може побити — «Беру»: забирає всі карти зі столу й пропускає хід.</li></ul></div><figure><img src="/img/rules/durak_beats_uk.png" alt="На столі дев&#x27;ятка чирв. Світяться карти, якими її можна побити." loading="lazy"><figcaption>На столі дев&#x27;ятка чирв. Світяться карти, якими її можна побити.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Особливі випадки</h4><ul><li>Після кожного бою всі добирають карти з колоди до шести: спершу той, хто ходив, а той, хто відбивався, — останнім.</li><li>Перевідний режим: замість побити можна покласти карту того ж значення і перевести бій на наступного гравця.</li><li>Можна обрати, щоб у першому бою було не більше 5 карт.</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>Кінець партії</h4><ul><li>Коли колода скінчилась, гравці по черзі виходять, щойно позбулися карт.</li><li>Хто лишився з картами останнім, той дурак. Якщо останні карти скінчились в обох одночасно — нічия.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Правильний хід</h4><ul><li>Козир — бубни. На столі дев&#x27;ятка чирв.</li><li>Дама чирв її б&#x27;є: та сама масть і старша карта.</li></ul></div><figure><img src="/img/rules/durak_ok_uk.png" alt="Правильний хід" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Типова помилка</h4><ul><li>Король пік дев&#x27;ятку чирв не б&#x27;є: це інша масть і не козир.</li><li>Тут годяться лише старша чирва або козир.</li></ul></div><figure><img src="/img/rules/durak_bad_uk.png" alt="Типова помилка" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Завантажити гру</a>
+    <a class="btn btn-glass" href="/play/index.html">Грати в браузері</a>
+  </div>
+</section>
+<section class="rules" id="rules-checkers" hidden aria-labelledby="rules-checkers-h">
+  <header class="rules-head">
+    <img src="/img/checkers.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Правила</p>
+      <h2 id="rules-checkers-h">Шашки</h2>
+      <p>Стара гра на шаховій дошці: шашки ходять по діагоналі, б&#x27;ють, перестрибуючи суперника, а дійшовши до краю, стають дамками.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>Мета</h4><ul><li>Забрати всі шашки суперника або залишити його без ходу.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Підготовка</h4><ul><li>Руські шашки: у кожного по 12 шашок на темних клітинках трьох крайніх рядів.</li><li>Інші види — міжнародні, бразильські, англійські, італійські, іспанські, турецькі й піддавки — обирають перед партією.</li></ul></div><figure><img src="/img/rules/ck_start.png" alt="Початкова позиція руських шашок." loading="lazy"><figcaption>Початкова позиція руських шашок.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Перший хід</h4><ul><li>Першими ходять білі.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Ходи й дії</h4><ul><li>Проста шашка ходить на одну клітинку по діагоналі вперед.</li><li>Шашку суперника б&#x27;ють, перестрибуючи її на вільну клітинку за нею. Проста б&#x27;є і вперед, і назад.</li><li>Якщо після бою можна бити ще, хід триває тією ж шашкою.</li></ul></div><figure><img src="/img/rules/ck_chain.png" alt="Одна шашка б&#x27;є двічі за один хід." loading="lazy"><figcaption>Одна шашка б&#x27;є двічі за один хід.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Особливі випадки</h4><ul><li>Бити обов&#x27;язково, якщо в налаштуваннях партії це не вимкнено.</li><li>Шашка, що дійшла до останнього ряду, стає дамкою і ходить по діагоналі на будь-яку відстань.</li><li>Якщо 15 ходів поспіль обидва ходять лише дамками й ніхто не б&#x27;є, партія закінчується внічию.</li></ul></div><figure><img src="/img/rules/ck_king.png" alt="Дамка ходить по діагоналі на будь-яку відстань." loading="lazy"><figcaption>Дамка ходить по діагоналі на будь-яку відстань.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Кінець партії</h4><ul><li>Програє той, у кого не лишилось шашок або ходів.</li><li>У піддавках навпаки: виграє той, хто першим віддав усі шашки або лишився без ходів.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Правильний хід</h4><ul><li>Біла шашка на c3 може побити шашку на d4.</li><li>Бій обов&#x27;язковий, тож правильний хід — c3 через d4 на e5.</li></ul></div><figure><img src="/img/rules/ck_ok.png" alt="Правильний хід" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Типова помилка</h4><ul><li>Тихий хід g3–h4, коли можна бити, зробити не можна.</li><li>Гра покаже, що треба бити.</li></ul></div><figure><img src="/img/rules/ck_bad.png" alt="Типова помилка" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Завантажити гру</a>
+    <a class="btn btn-glass" href="/play/index.html">Грати в браузері</a>
+  </div>
+</section>
+<section class="rules" id="rules-nardy" hidden aria-labelledby="rules-nardy-h">
+  <header class="rules-head">
+    <img src="/img/nardy.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Правила</p>
+      <h2 id="rules-nardy-h">Нарди</h2>
+      <p>Одна з найдавніших ігор світу: кубики, 15 шашок і гонка до свого дому. Удача кидає кубики, а перемагає той, хто краще ними розпорядиться.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rv-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-rv="long">Довгі нарди</button><button type="button" role="tab" aria-selected="false" data-rv="short">Короткі нарди</button></div><div class="rv" data-rv="long"><div class="rule"><div class="rule-txt"><h4>Мета</h4><ul><li>Першим завести всі 15 шашок у свій дім і вивести їх з дошки.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Підготовка</h4><ul><li>Усі 15 шашок кожного стоять на одному пункті — «голові».</li><li>Обидва ходять по колу в один бік, кожен від своєї голови до свого дому.</li></ul></div><figure><img src="/img/rules/nr_start_long.png" alt="Початкова позиція." loading="lazy"><figcaption>Початкова позиція.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Перший хід</h4><ul><li>Кожен кидає один кубик. У кого більше, той ходить першим.</li><li>Потім він кидає обидва кубики й робить перший хід.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Ходи й дії</h4><ul><li>Кидаєте два кубики й ходите на стільки пунктів, скільки випало: на кожен кубик — окремий крок, однією шашкою або двома.</li><li>Дубль — два однакові — дає чотири кроки.</li><li>Якщо можна зіграти обидва кубики, треба зіграти обидва. Якщо лише один — більший.</li></ul></div><figure><img src="/img/rules/nr_steps_long.png" alt="Кубики на бару. Кільця — куди можна піти цією шашкою." loading="lazy"><figcaption>Кубики на бару. Кільця — куди можна піти цією шашкою.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Особливі випадки</h4><ul><li>Бити не можна: на пункт, де стоїть хоч одна шашка суперника, ставати не можна.</li><li>З голови за хід можна зняти лише одну шашку. Виняток — перший хід з дублем 6-6, 4-4 чи 3-3: тоді дві.</li><li>Не можна будувати шість шашок поспіль, якщо попереду них немає жодної шашки суперника.</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>Кінець партії</h4><ul><li>Коли всі шашки вдома, їх виводять: точним кубиком або більшим, якщо далі шашок немає.</li><li>Хто перший вивів усі, той виграв. Марс — суперник не вивів жодної — рахується за дві перемоги.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Правильний хід</h4><ul><li>Кубики 6 і 5 на першому ході.</li><li>Одна шашка з голови проходить 6, а потім ще 5 пунктів.</li></ul></div><figure><img src="/img/rules/nr_ok_long.png" alt="Правильний хід" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Типова помилка</h4><ul><li>Зняти з голови дві шашки, на 6 і на 5, не можна: з голови за хід — лише одна.</li><li>Гра другу шашку з голови не пустить.</li></ul></div><figure><img src="/img/rules/nr_bad_long.png" alt="Типова помилка" loading="lazy"></figure></div></div><div class="rv" data-rv="short" hidden><div class="rule"><div class="rule-txt"><h4>Мета</h4><ul><li>Першим завести всі 15 шашок у свій дім і вивести їх з дошки.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Підготовка</h4><ul><li>Шашки вже розставлені по дошці: по 2, 5, 3 і 5 на чотирьох пунктах.</li><li>Гравці ходять назустріч один одному, кожен до свого дому.</li></ul></div><figure><img src="/img/rules/nr_start_short.png" alt="Початкова позиція." loading="lazy"><figcaption>Початкова позиція.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Перший хід</h4><ul><li>Кожен кидає один кубик. У кого більше, той ходить першим.</li><li>Ці два кубики й стають його першим ходом.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Ходи й дії</h4><ul><li>Кидаєте два кубики й ходите на стільки пунктів, скільки випало: на кожен кубик — окремий крок, однією шашкою або двома.</li><li>Дубль — два однакові — дає чотири кроки.</li><li>Якщо можна зіграти обидва кубики, треба зіграти обидва. Якщо лише один — більший.</li></ul></div><figure><img src="/img/rules/nr_steps_short.png" alt="Кубики на бару. Кільця — куди можна піти цією шашкою." loading="lazy"><figcaption>Кубики на бару. Кільця — куди можна піти цією шашкою.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Особливі випадки</h4><ul><li>Одиноку шашку суперника можна збити: вона йде на бар.</li><li>Збита шашка має повернутися в гру з самого початку, перш ніж ходити будь-чим іншим.</li><li>На пункт, де дві чи більше шашок суперника, ставати не можна.</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>Кінець партії</h4><ul><li>Коли всі шашки вдома, їх виводять: точним кубиком або більшим, якщо далі шашок немає.</li><li>Марс — суперник не вивів жодної — рахується за дві перемоги. Бекгемон — у суперника ще й шашка на барі чи у вашому домі — за три.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Правильний хід</h4><ul><li>Кубики 5 і 3. Чорна шашка стоїть сама.</li><li>Біла йде на 3 пункти й збиває її на бар.</li></ul></div><figure><img src="/img/rules/nr_ok_short.png" alt="Правильний хід" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Типова помилка</h4><ul><li>Іти на 5 пунктів не можна: там чотири чорні шашки.</li><li>Пункт, де дві чи більше шашок суперника, закритий.</li></ul></div><figure><img src="/img/rules/nr_bad_short.png" alt="Типова помилка" loading="lazy"></figure></div></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Завантажити гру</a>
+    <a class="btn btn-glass" href="/play/index.html">Грати в браузері</a>
+  </div>
+</section>
+<section class="rules" id="rules-chess" hidden aria-labelledby="rules-chess-h">
+  <header class="rules-head">
+    <img src="/img/chess.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Правила</p>
+      <h2 id="rules-chess-h">Шахи</h2>
+      <p>Гра, у якій немає випадку: дві армії по 16 фігур і одна мета — поставити мат королю суперника.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>Мета</h4><ul><li>Поставити мат королю суперника.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Підготовка</h4><ul><li>У кожного 16 фігур: король, ферзь, дві тури, два слони, два коні й вісім пішаків.</li><li>Дошку кладуть так, щоб праворуч унизу була світла клітинка.</li></ul></div><figure><img src="/img/rules/ch_start.png" alt="Початкова позиція." loading="lazy"><figcaption>Початкова позиція.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Перший хід</h4><ul><li>Першими ходять білі, далі по черзі.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Ходи й дії</h4><ul><li>Король ходить на одну клітинку в будь-який бік. Ферзь — на будь-яку відстань по прямій чи діагоналі.</li><li>Тура ходить по прямій, слон — по діагоналі.</li><li>Кінь ходить буквою «Г» і перестрибує через фігури.</li><li>Пішак іде на клітинку вперед, з початкового ряду — на дві, а б&#x27;є навскіс.</li></ul></div><figure><img src="/img/rules/ch_knight.png" alt="Кінь ходить буквою «Г»: тут у нього вісім ходів, один із них — взяття." loading="lazy"><figcaption>Кінь ходить буквою «Г»: тут у нього вісім ходів, один із них — взяття.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Особливі випадки</h4><ul><li>Рокіровка: король іде на дві клітинки до тури, а тура стає поруч з іншого боку.</li><li>Взяття на проході: пішака, що щойно пройшов дві клітинки повз вашого, можна побити так, ніби він пройшов одну.</li><li>Пішак, що дійшов до останнього ряду, стає ферзем, турою, слоном чи конем — на ваш вибір.</li><li>Шах — король під ударом: треба закритись, утекти чи побити того, хто б&#x27;є.</li></ul></div><figure><img src="/img/rules/ch_ep.png" alt="Чорний пішак щойно пройшов d7–d5. Пішак e5 бере його на проході." loading="lazy"><figcaption>Чорний пішак щойно пройшов d7–d5. Пішак e5 бере його на проході.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Кінець партії</h4><ul><li>Мат — від шаху немає порятунку: перемога.</li><li>Пат — ходити нікуди, але шаху немає: нічия. Нічия й тоді, коли 50 ходів ніхто не бив і не ходив пішаком, коли позиція тричі повторилась або нікому нема чим поставити мат.</li><li>Можна здатися. З годинником програє той, у кого скінчився час.</li></ul></div><figure><img src="/img/rules/ch_mate.png" alt="Мат: король не може втекти, бо його закривають власні пішаки." loading="lazy"><figcaption>Мат: король не може втекти, бо його закривають власні пішаки.</figcaption></figure></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Правильний хід</h4><ul><li>Король і тура ще не ходили, між ними порожньо, шаху немає.</li><li>Рокіровка: король e1–g1, тура сама стає на f1.</li></ul></div><figure><img src="/img/rules/ch_ok.png" alt="Правильний хід" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Типова помилка</h4><ul><li>Кінь на e2 закриває короля від тури e8.</li><li>Піти ним не можна: свій король опинився б під ударом.</li></ul></div><figure><img src="/img/rules/ch_bad.png" alt="Типова помилка" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Завантажити гру</a>
+    <a class="btn btn-glass" href="/play/index.html">Грати в браузері</a>
+  </div>
+</section>
+</div>
+
+<div class="pick" id="mac-pick" hidden>
+  <div class="pick-bg" data-close></div>
+  <div class="pick-box" role="dialog" aria-modal="true" aria-labelledby="mac-pick-h">
+    <h3 id="mac-pick-h">Як встановити на Mac?</h3>
+    <a class="pick-opt" id="mac-pick-tf" href="#">
+      <span class="pick-ico ico-c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2 3 2 6 0 9-2-3-2-6 0-9Z"/><path d="M12 12c3 2 6 2 9 0-3-2-6-2-9 0ZM12 12c-3 2-6 2-9 0 3-2 6-2 9 0ZM12 12c2 3 2 6 0 9-2-3-2-6 0-9Z"/></svg></span>
+      <span class="pick-txt"><b>Через TestFlight</b><span>Програма Apple для тестувальників. Найпростіше, і нові версії ставляться в один дотик.</span></span>
+      <svg class="pick-go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
+    <a class="pick-opt" id="mac-pick-zip" href="#">
+      <span class="pick-ico ico-o"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg></span>
+      <span class="pick-txt"><b>Архів ZIP</b><span>Завантажити й запустити без TestFlight. Нові версії завантажувати вручну.</span></span>
+      <svg class="pick-go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
+    <button class="pick-cancel" type="button" data-close>Скасувати</button>
+  </div>
+</div>
+
+<script src="/navigation.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
