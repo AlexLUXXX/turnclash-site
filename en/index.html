@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Turnclash — Sea Battle, Durak, Checkers, Backgammon (Nardy), Chess and Poker online with friends in 3D</title>
+<meta name="description" content="Play sea battle, Durak, checkers, backgammon (Nardy), chess and poker online with friends or against the computer. Real 3D, voice chat, private rooms with a code, no ads. On iPhone, Android, Mac, Windows and in your browser.">
+<link rel="canonical" href="https://turnclash.com/en/">
+<link rel="alternate" hreflang="uk" href="https://turnclash.com/">
+<link rel="alternate" hreflang="en" href="https://turnclash.com/en/">
+<link rel="alternate" hreflang="de" href="https://turnclash.com/de/">
+<link rel="alternate" hreflang="es" href="https://turnclash.com/es/">
+<link rel="alternate" hreflang="fr" href="https://turnclash.com/fr/">
+<link rel="alternate" hreflang="pl" href="https://turnclash.com/pl/">
+<link rel="alternate" hreflang="pt" href="https://turnclash.com/pt/">
+<link rel="alternate" hreflang="tr" href="https://turnclash.com/tr/">
+<link rel="alternate" hreflang="ja" href="https://turnclash.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://turnclash.com/ko/">
+<link rel="alternate" hreflang="zh" href="https://turnclash.com/zh/">
+<link rel="alternate" hreflang="ru" href="https://turnclash.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://turnclash.com/en/">
+<meta name="robots" content="index, follow, max-image-preview:large, noai, noimageai">
+<meta name="copyright" content="© 2026 LUX Company. All rights reserved.">
+<meta name="theme-color" content="#05070d">
+<meta property="og:site_name" content="Turnclash">
+<meta property="og:title" content="Turnclash — classic board games online with friends in 3D">
+<meta property="og:description" content="Sea Battle, Durak, Checkers, Nardy, Chess and Poker. Play with friends with voice and chat, or against the computer. No ads.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://turnclash.com/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://turnclash.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://turnclash.com/img/share.jpg">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "VideoGame", "name": "Turnclash", "url": "https://turnclash.com/en/", "image": "https://turnclash.com/img/share.jpg", "inLanguage": "en", "description": "Classic board games in 3D: sea battle, Durak, checkers, backgammon (Nardy), chess and poker. Play online with friends with voice and chat, or against the computer.", "genre": ["Board game", "Card game", "Strategy"], "gamePlatform": ["iOS", "Android", "macOS", "Windows", "Web browser"], "applicationCategory": "GameApplication", "operatingSystem": "iOS, Android, macOS, Windows, Web", "playMode": ["SinglePlayer", "MultiPlayer"], "author": {"@type": "Organization", "name": "LUX Company"}, "publisher": {"@type": "Organization", "name": "LUX Company"}}, {"@context": "https://schema.org", "@type": "WebSite", "name": "Turnclash", "url": "https://turnclash.com/en/", "inLanguage": "en"}]</script>
+<script>window.TC = {"version_word": "Beta version", "from_word": "from", "soon": "Soon", "tf_open": "Open in TestFlight", "fb_short": "Please write a few words about what happened.", "fb_sending": "Sending…", "fb_ok": "Thank you! We got your feedback.", "fb_err": "Couldn't send. Check your connection and try again.", "fb_mail": "Opening your mail app — just press Send.", "fb_later": "Feedback will be available very soon.", "fb_k1": "Bug", "fb_k2": "Idea", "fb_k3": "Other", "lang": "en", "langs": {"uk": {"path": "/", "hint": "Сайт українською", "tag": "uk"}, "en": {"path": "/en/", "hint": "View this site in English", "tag": "en"}, "de": {"path": "/de/", "hint": "Diese Seite auf Deutsch", "tag": "de"}, "es": {"path": "/es/", "hint": "Ver este sitio en español", "tag": "es"}, "fr": {"path": "/fr/", "hint": "Voir ce site en français", "tag": "fr"}, "pl": {"path": "/pl/", "hint": "Zobacz stronę po polsku", "tag": "pl"}, "pt": {"path": "/pt/", "hint": "Ver este site em português", "tag": "pt-br"}, "tr": {"path": "/tr/", "hint": "Bu siteyi Türkçe gör", "tag": "tr"}, "ja": {"path": "/ja/", "hint": "日本語で表示", "tag": "ja"}, "ko": {"path": "/ko/", "hint": "한국어로 보기", "tag": "ko"}, "zh": {"path": "/zh/", "hint": "查看简体中文版", "tag": "zh-cn"}, "ru": {"path": "/ru/", "hint": "Сайт на русском", "tag": "ru"}}};
+/* Мова: сайт сам відкриває сторінку мовою браузера, а вибір із меню запам'ятовує. Пошукових роботів не перекидаємо. */
+(function (T) {
+  try {
+    if (T.lang !== "uk" || /bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent)) return;
+    // Повернення зі сторінки гри має зберегти обрану мову й розділ.
+    if (document.referrer && new URL(document.referrer).origin === location.origin) return;
+    var saved = localStorage.getItem("tc-lang");
+    var want = saved && T.langs[saved] ? saved : "";
+    if (!want) {
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+      for (var i = 0; i < prefs.length && !want; i++) {
+        var two = String(prefs[i]).toLowerCase().slice(0, 2);
+        if (T.langs[two]) want = two;
+        else if (two === "be") want = "uk";
+      }
+      if (!want) want = "en";
+    }
+    if (want === T.lang || sessionStorage.getItem("tc-lang-jump")) return;
+    sessionStorage.setItem("tc-lang-jump", "1");
+    location.replace(T.langs[want].path + location.hash);
+  } catch (e) {}
+})(window.TC);
+</script>
+</head>
+<body>
+<!-- Згенеровано tools/site/build_site.py. Правити там, не тут. -->
+
+<div class="bg" aria-hidden="true">
+  <div class="bg-glow bg-glow-c"></div>
+  <div class="bg-glow bg-glow-o"></div>
+  <div class="bg-floor"></div>
+  <div class="bg-grain"></div>
+</div>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="/en/" aria-label="Turnclash">
+      <img src="/icon.svg" alt="" width="34" height="34">
+      <span class="wordmark"><b>TURN</b><i>CLASH</i></span>
+    </a>
+    <nav class="nav">
+      <a href="#games">Games</a>
+      <a href="#features">Features</a>
+      <a href="#download">Get the game</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+    <details class="lang">
+      <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span>EN</span></summary>
+      <div class="lang-menu">
+        <a href="/" hreflang="uk" lang="uk" data-lang="uk">Українська</a>
+        <a href="/en/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a>
+        <a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+        <a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a>
+        <a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+        <a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+        <a href="/pt/" hreflang="pt" lang="pt-BR" data-lang="pt">Português</a>
+        <a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+        <a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+        <a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
+        <a href="/zh/" hreflang="zh" lang="zh-CN" data-lang="zh">简体中文</a>
+        <a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+
+  <!-- Перший екран: два промені назустріч, як у заставці гри -->
+  <section class="hero">
+    <div class="beams" aria-hidden="true">
+      <span class="beam beam-c"></span>
+      <span class="beam beam-o"></span>
+      <span class="flash"></span>
+    </div>
+
+    <div class="hero-in">
+      <div class="hero-text">
+        <a class="beta reveal" href="#beta"><span class="beta-tag">Beta</span><span id="version">Beta version 10.8</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+        <p class="eyebrow reveal"><span class="dot"></span>Classic games · Living 3D · Friends at the table</p>
+        <h1 class="reveal">
+          <span class="h1-turn">Take a seat.</span>
+          <span class="h1-clash">Friends are here.</span>
+        </h1>
+        <p class="lead reveal">Sea Battle, Durak, Checkers, Nardy, Chess and Poker — in real 3D, against the computer or with friends. Voice, chat, rooms with a code and fair play with no ads.</p>
+        <div class="actions reveal">
+          <a class="btn btn-primary" href="#download" data-get>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg>
+            Download the game
+          </a>
+          <a class="btn btn-glass" href="/play/index.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+            Play in browser
+          </a>
+        </div>
+        <p class="first-run reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>The first launch in a browser can take up to a minute — the game downloads only once.</p>
+        <ul class="platforms reveal">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>iPhone</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="2.5" width="15" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>iPad</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17V11a7 7 0 0 1 14 0v6z"/><path d="M8 5.5 6.6 3.5M16 5.5l1.4-2"/><circle cx="9.3" cy="10.5" r=".7"/><circle cx="14.7" cy="10.5" r=".7"/><path d="M5 13.5h14"/></svg>Android</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="11.5" rx="2"/><path d="M2 19.5h20"/></svg>Mac</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.6 10.5 4.6v6.9h-7zM12.5 4.3l8-1.1v8.3h-8zM3.5 12.5h7v6.9l-7-1zM12.5 12.5h8v8.3l-8-1.1z"/></svg>Windows</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c-2.3 0-3.6 1.9-3.6 4.4 0 1.5-.4 2.6-1.4 4-1.3 1.8-2.4 3.7-2.4 5.9 0 .9.3 1.6.8 2.1L8 20.8c1.2.5 2.6.7 4 .7s2.8-.2 4-.7l2.6-1.6c.5-.5.8-1.2.8-2.1 0-2.2-1.1-4.1-2.4-5.9-1-1.4-1.4-2.5-1.4-4 0-2.5-1.3-4.4-3.6-4.4Z"/><circle cx="10.6" cy="7.4" r=".6"/><circle cx="13.4" cy="7.4" r=".6"/><path d="M10.9 9.4 12 10.2l1.1-.8"/></svg>Linux</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z"/></svg>Browser</li>
+        </ul>
+      </div>
+
+      <div class="fan" aria-hidden="true">
+        <div class="fan-card" style="--i:0"><img src="/img/durak.jpg" alt=""></div>
+        <div class="fan-card" style="--i:1"><img src="/img/checkers.jpg" alt=""></div>
+        <div class="fan-card" style="--i:2"><img src="/img/sea.jpg" alt=""></div>
+        <div class="fan-card" style="--i:3"><img src="/img/chess.jpg" alt=""></div>
+        <div class="fan-card" style="--i:4"><img src="/img/nardy.jpg" alt=""></div>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#games" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- Ігри -->
+  <section class="section" id="games">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Games</p>
+      <h2>Every game, <em>its own table</em></h2>
+      <p class="sec-lead">Each game is crafted on its own: its own lighting, boards, pieces and rules. Every one has 3D and 2D, computer opponents of different strength, a timer and play with friends. New games arrive with updates.</p>
+    </div>
+
+    <div class="games">
+      <article class="game tilt reveal" style="--acc:#52adff">
+        <img src="/img/sea.jpg" alt="Sea Battle in 3D: ships on a grid in an evening sea" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13"/><path d="M12 4.5 18 14h-6z"/><path d="M12 7 7.5 14H12"/><path d="M3.5 17h17l-2.2 3.5H5.7z"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/en/sea/">Sea Battle</a></h3>
+          <button type="button" class="game-more" data-game="sea" aria-haspopup="dialog" aria-label="Sea Battle — How to play">How to play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#ff6b6b">
+        <img src="/img/durak.jpg" alt="Durak: cards on green felt" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="10" height="14" rx="2" transform="rotate(-12 8.5 12)"/><rect x="10.5" y="5" width="10" height="14" rx="2" transform="rotate(10 15.5 12)"/></svg></span>
+        <span class="game-seats" title="2–6"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2–6</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/en/durak/">Durak</a></h3>
+          <button type="button" class="game-more" data-game="durak" aria-haspopup="dialog" aria-label="Durak — How to play">How to play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#ffbd57">
+        <img src="/img/checkers.jpg" alt="Checkers on a 3D board" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="9" rx="7.5" ry="3.2"/><path d="M4.5 9v3.5c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2V9"/><path d="M4.5 12.5V16c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2v-3.5"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/en/checkers/">Checkers</a></h3>
+          <button type="button" class="game-more" data-game="checkers" aria-haspopup="dialog" aria-label="Checkers — How to play">How to play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#6be699">
+        <img src="/img/nardy.jpg" alt="Nardy backgammon board with checkers and dice" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="10" height="10" rx="2.2" transform="rotate(-10 8 12)"/><rect x="11" y="9" width="10" height="10" rx="2.2" transform="rotate(12 16 14)"/><circle cx="6.3" cy="10.2" r=".9"/><circle cx="9.6" cy="13.6" r=".9"/><circle cx="16" cy="14" r=".9"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/en/nardy/">Nardy</a></h3>
+          <button type="button" class="game-more" data-game="nardy" aria-haspopup="dialog" aria-label="Nardy — How to play">How to play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#b39aff">
+        <img src="/img/chess.jpg" alt="Chess game on a green board" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h11"/><path d="M8.5 20c0-3.5 1.4-5.3 3-7l-3.6.6L6.5 11 11 5.5l1-2.5 1.2 2.6c3.2 1.4 4.8 4.8 4.8 9V20"/><circle cx="12.4" cy="8.6" r=".7"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/en/chess/">Chess</a></h3>
+          <button type="button" class="game-more" data-game="chess" aria-haspopup="dialog" aria-label="Chess — How to play">How to play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#f2c14e">
+        <img src="/img/poker.jpg" alt="Poker: cards and chips on the table" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.6"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg></span>
+        <span class="game-seats" title="2–6"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2–6</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/en/poker/">Poker</a></h3>
+          <button type="button" class="game-more" data-game="poker" aria-haspopup="dialog" aria-label="Poker — How to play">How to play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Можливості -->
+  <section class="section" id="features">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Features</p>
+      <h2>Play together, <em>like at one table</em></h2>
+    </div>
+
+    <div class="bento">
+      <div class="tile tile-wide reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="9" height="13" rx="2"/><rect x="14" y="8" width="7.5" height="11" rx="1.8"/><path d="M6 15h2M16.8 16h2"/></svg></div>
+        <h3>Everyone plays with everyone</h3>
+        <p>iPhone vs Android, Mac vs Windows — and a friend can join straight from a browser without installing anything. Voice works across all of them too.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></div>
+        <h3>Calls and voice for up to 8</h3>
+        <p>Call a friend directly or gather in a friends room — up to 8 people with voice and chat. On iPhone a call rings like a regular phone call even when the game is in the background, and noise suppression with echo cancellation keeps it clean.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Watch a friend&#x27;s match</h3>
+        <p>Ask for permission and watch your friend play live: their table, their moves, every moment.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.6-2.1-.4-1.2.4-2.4 1.7-2.4H18a3 3 0 0 0 3-3 9 9 0 0 0-9-7.5Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="8" r="1"/></svg></div>
+        <h3>Your own style</h3>
+        <p>Stickers with the game&#x27;s characters to tease your opponent, and themes from dark to light. The table&#x27;s atmosphere changes with the time of day.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg></div>
+        <h3>Play without internet</h3>
+        <p>At home on the same Wi-Fi, two people can play even when the internet is down.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5 12 21l9-4.5"/></svg></div>
+        <h3>Real 3D and clean 2D</h3>
+        <p>Light, shadows and materials like in big games. Want it simpler? Switch to 2D any time, even mid-game.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><circle cx="17.5" cy="17.5" r="3.5"/></svg></div>
+        <h3>Depth in every game</h3>
+        <p>8 kinds of checkers. Durak with 24, 36 or 52 cards for up to 6 players. Sea Battle with an arsenal of weapons and mines.</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h6"/></svg></div>
+        <h3>Lobby and rooms with a code</h3>
+        <p>Quick match, invites for friends and rooms you join with a code.</p>
+      </div>
+      <div class="tile tile-full tile-accent reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+        <h3>Fair play</h3>
+        <p>No ads, no quests and no battle passes. Just the game — and the people you play with.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Встановити -->
+  <section class="section" id="download">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Get the game</p>
+      <h2>On any <em>device you own</em></h2>
+      <p class="sec-lead">Friends on iPhone, Android, Mac and Windows play together in the same rooms.</p>
+    </div>
+
+    <div class="beta-note reveal" id="beta">
+      <div class="beta-note-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg></div>
+      <div>
+        <h3>This is still a beta</h3>
+        <p>The game is growing fast: new versions come out often, and some things may not work perfectly yet. The first launch takes longer than the next ones — the game is getting ready for your device. Keep it updated and be the first to see what&#x27;s new.</p>
+      </div>
+    </div>
+
+    <div class="get">
+      <div class="plat reveal" id="test">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+        <h3>iPhone and iPad</h3>
+        <p>Via Apple TestFlight. First install <a href="https://apps.apple.com/app/testflight/id899247664" target="_blank" rel="noopener">TestFlight from the App Store</a>.</p>
+        <a class="dl btn btn-primary" id="tf-ios" href="#"><span id="tf-ios-note">Soon</span></a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M5 17V11a7 7 0 0 1 14 0v6z"/><path d="M8 5.5 6.6 3.5M16 5.5l1.4-2"/><circle cx="9.3" cy="10.5" r=".7"/><circle cx="14.7" cy="10.5" r=".7"/><path d="M5 13.5h14"/></svg></div>
+        <h3>Android</h3>
+        <p>APK file. After downloading, allow installation from your browser.</p>
+        <a class="dl btn btn-primary" data-file="Turnclash-Android.apk" href="#">Download APK</a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="11.5" rx="2"/><path d="M2 19.5h20"/></svg></div>
+        <h3>Mac</h3>
+        <p>The easiest way is TestFlight. Or a ZIP archive if TestFlight doesn&#x27;t suit you.</p>
+        <a class="dl btn btn-primary" id="tf-mac" href="#"><span id="tf-mac-note">Soon</span></a>
+        <a class="dl link-sm" data-file="Turnclash-Mac.zip" href="#">ZIP archive for Mac</a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M3.5 5.6 10.5 4.6v6.9h-7zM12.5 4.3l8-1.1v8.3h-8zM3.5 12.5h7v6.9l-7-1zM12.5 12.5h8v8.3l-8-1.1z"/></svg></div>
+        <h3>Windows</h3>
+        <p>ZIP archive for 64-bit Windows. Unpack it and run Turnclash.exe.</p>
+        <a class="dl btn btn-primary" data-file="Turnclash-Windows-x64.zip" href="#">Download ZIP</a>
+      </div>
+      <div class="plat plat-soon reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M12 2.8c-2.3 0-3.6 1.9-3.6 4.4 0 1.5-.4 2.6-1.4 4-1.3 1.8-2.4 3.7-2.4 5.9 0 .9.3 1.6.8 2.1L8 20.8c1.2.5 2.6.7 4 .7s2.8-.2 4-.7l2.6-1.6c.5-.5.8-1.2.8-2.1 0-2.2-1.1-4.1-2.4-5.9-1-1.4-1.4-2.5-1.4-4 0-2.5-1.3-4.4-3.6-4.4Z"/><circle cx="10.6" cy="7.4" r=".6"/><circle cx="13.4" cy="7.4" r=".6"/><path d="M10.9 9.4 12 10.2l1.1-.8"/></svg></div>
+        <h3>Linux</h3>
+        <p>A Linux version is on the way. Tell us in the feedback form if you&#x27;re waiting for it.</p>
+        <a class="btn btn-glass off" aria-disabled="true">Soon</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Відгук -->
+  <section class="section" id="feedback">
+    <div class="fb reveal">
+      <div class="fb-text">
+        <p class="eyebrow">Feedback</p>
+        <h2>Help us <em>make the game better</em></h2>
+        <p class="sec-lead">Found a bug, have an idea or just want to say what you liked? We read every message ourselves — that&#x27;s where new features come from.</p>
+        <ul class="fb-points">
+          <li><span>🐞</span>Bugs and freezes</li>
+          <li><span>💡</span>Ideas and new games</li>
+          <li><span>❤️</span>What you liked</li>
+        </ul>
+      </div>
+      <form class="fb-form" id="fb-form" novalidate>
+        <div class="fb-kinds" role="radiogroup" aria-label="Feedback type">
+          <label><input type="radio" name="kind" value="bug" checked><span>Bug</span></label>
+          <label><input type="radio" name="kind" value="idea"><span>Idea</span></label>
+          <label><input type="radio" name="kind" value="other"><span>Other</span></label>
+        </div>
+        <div class="fb-row">
+          <label class="fb-field">
+            <span>Game</span>
+            <select name="game">
+              <option value="all">Whole app</option>
+              <option value="sea">Sea Battle</option>
+              <option value="durak">Durak</option>
+              <option value="checkers">Checkers</option>
+              <option value="nardy">Nardy</option>
+              <option value="chess">Chess</option>
+              <option value="poker">Poker</option>
+            </select>
+          </label>
+          <label class="fb-field">
+            <span>Device</span>
+            <select name="device">
+              <option value="ios">iPhone or iPad</option><option value="android">Android</option><option value="mac">Mac</option><option value="windows">Windows</option><option value="web">Browser</option>
+            </select>
+          </label>
+        </div>
+        <label class="fb-field">
+          <span>Message</span>
+          <textarea name="text" rows="5" maxlength="3000" placeholder="What happened, or what would you like to see?" required></textarea>
+        </label>
+        <label class="fb-field">
+          <span>How can we reach you <i>(optional)</i></span>
+          <input name="contact" type="text" maxlength="120" placeholder="Email or Telegram (@username)">
+        </label>
+        <button class="btn btn-primary fb-send" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-6 16-3-7-7-1Z"/></svg>
+          Send feedback
+        </button>
+        <p class="fb-status" id="fb-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Фінал -->
+  <section class="final reveal">
+    <img class="final-icon" src="/icon.svg" alt="" width="88" height="88">
+    <h2>Your move</h2>
+    <p>Call your friends and take a seat at the table.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#download" data-get>Download the game</a>
+      <a class="btn btn-glass" href="/play/index.html">Play in browser</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand" href="/en/"><img src="/icon.svg" alt="" width="26" height="26"><span class="wordmark"><b>TURN</b><i>CLASH</i></span></a>
+    <p class="foot-copy">© 2026 LUX Company. All rights reserved.</p>
+    <p id="foot-version">Beta version 10.8</p>
+  </div>
+  <nav class="foot-langs" aria-label="Language">
+    <a href="/" hreflang="uk" lang="uk" data-lang="uk">Українська</a>
+    <a href="/en/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a>
+    <a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+    <a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a>
+    <a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+    <a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+    <a href="/pt/" hreflang="pt" lang="pt-BR" data-lang="pt">Português</a>
+    <a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+    <a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+    <a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
+    <a href="/zh/" hreflang="zh" lang="zh-CN" data-lang="zh">简体中文</a>
+    <a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a>
+  </nav>
+</footer>
+
+<div class="pick rules-modal" id="rules-modal" hidden>
+  <div class="pick-bg" data-close></div>
+  <div class="rules-box" role="dialog" aria-modal="true">
+    <button class="rules-x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="rules-scroll" id="rules-slot"></div>
+  </div>
+</div>
+<div class="rules-store">
+<section class="rules" id="rules-sea" hidden aria-labelledby="rules-sea-h">
+  <header class="rules-head">
+    <img src="/img/sea.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Rules</p>
+      <h2 id="rules-sea-h">Sea Battle</h2>
+      <p>Two admirals, two hidden fleets. Place your ships on your grid and take turns firing blind to find and sink the enemy fleet first.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>Goal</h4><ul><li>Sink all 10 enemy ships first.</li><li>Your fleet is visible. Fire shots to locate the hidden enemy ships.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Setup</h4><ul><li>Fleet: one ship of length 4, two of length 3, three of length 2 and four of length 1.</li><li>Place ships horizontally or vertically.</li><li>Leave a gap of one square between ships, even diagonally.</li></ul></div><figure><img src="/img/rules/sea_fleet_en.png" alt="A legal fleet. Red squares are forbidden." loading="lazy"><figcaption>A legal fleet. Red squares are forbidden.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>First move</h4><ul><li>You fire first against the computer.</li><li>Online, the game randomly selects and announces the first player.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Moves and actions</h4><ul><li>Choose one square on the enemy grid per shot.</li><li>Fire again after a hit. A miss ends your turn.</li><li>After a hit, try adjacent squares along the same row or column.</li></ul></div><figure><img src="/img/rules/sea_shots_en.png" alt="Two hits in a row reveal the direction of the ship. Try either end." loading="lazy"><figcaption>Two hits in a row reveal the direction of the ship. Try either end.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Special cases</h4><ul><li>When a ship sinks, the empty squares around it are marked automatically.</li><li>In advanced mode, each player places one mine before battle and can use each weapon once.</li><li>A salvo hits a 3×3 area. Radar counts intact segments there. A torpedo travels to the first ship in a row. An air strike hits four squares in a line.</li><li>Shooting an enemy mine damages one of your ships. Torpedoes and bombs destroy mines safely.</li></ul></div><figure><img src="/img/rules/sea_sunk_en.png" alt="The destroyer has sunk. Adjacent squares are marked automatically." loading="lazy"><figcaption>The destroyer has sunk. Adjacent squares are marked automatically.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Game over</h4><ul><li>The first player to sink the entire enemy fleet wins.</li><li>Surrender in the pause menu to give your opponent the win.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Legal move</h4><ul><li>Place the cruiser below the battleship with one empty row between them.</li><li>This is legal because the ships do not touch.</li></ul></div><figure><img src="/img/rules/sea_ok_en.png" alt="Legal move" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Common mistake</h4><ul><li>The destroyer touches the battleship diagonally.</li><li>The game rejects this placement and marks the square in red.</li></ul></div><figure><img src="/img/rules/sea_bad_en.png" alt="Common mistake" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Download the game</a>
+    <a class="btn btn-glass" href="/play/index.html">Play in browser</a>
+  </div>
+</section>
+<section class="rules" id="rules-durak" hidden aria-labelledby="rules-durak-h">
+  <header class="rules-head">
+    <img src="/img/durak.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Rules</p>
+      <h2 id="rules-durak-h">Durak</h2>
+      <p>The most popular card game across the former USSR. Defend, pile on and get rid of your cards — whoever is left holding cards last is the durak, the fool.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>Goal</h4><ul><li>Get rid of all your cards.</li><li>The last player holding cards loses.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Setup</h4><ul><li>Choose a deck of 24, 36 or 52 cards before the game.</li><li>Deal six cards per player. The last card is face up and determines the trump suit.</li></ul></div><figure><img src="/img/rules/durak_deal_en.png" alt="The trump card lies under the deck. Each player has six cards." loading="lazy"><figcaption>The trump card lies under the deck. Each player has six cards.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>First move</h4><ul><li>The player with the lowest trump starts.</li><li>You can choose a random first player in the game settings.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Moves and actions</h4><ul><li>The attacker plays a card. The defender must beat it.</li><li>Use a higher card of the same suit or a trump. Only a higher trump beats a trump.</li><li>Add cards matching a rank on the table. The attack is limited to six cards and the number of cards in the defender&#x27;s hand.</li><li>After a successful defence, discard the cards and let the defender attack. Otherwise the defender takes all cards and skips a turn.</li></ul></div><figure><img src="/img/rules/durak_beats_en.png" alt="The highlighted cards can beat the nine of hearts." loading="lazy"><figcaption>The highlighted cards can beat the nine of hearts.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Special cases</h4><ul><li>After each round, draw up to six cards each. The attacker draws first and the defender last.</li><li>In transfer mode, play a card of the same rank to pass the attack to the next player.</li><li>You can limit the first attack to five cards.</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>Game over</h4><ul><li>Once the deck is empty, players leave the game as they run out of cards.</li><li>The last player with cards loses. If both run out together, the game is a draw.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Legal move</h4><ul><li>Diamonds are trumps. The attacker plays the nine of hearts.</li><li>The queen of hearts wins because it is a higher card of the same suit.</li></ul></div><figure><img src="/img/rules/durak_ok_en.png" alt="Legal move" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Common mistake</h4><ul><li>The king of spades cannot beat the nine of hearts because spades are not trumps.</li><li>Only a higher heart or a trump can win here.</li></ul></div><figure><img src="/img/rules/durak_bad_en.png" alt="Common mistake" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Download the game</a>
+    <a class="btn btn-glass" href="/play/index.html">Play in browser</a>
+  </div>
+</section>
+<section class="rules" id="rules-checkers" hidden aria-labelledby="rules-checkers-h">
+  <header class="rules-head">
+    <img src="/img/checkers.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Rules</p>
+      <h2 id="rules-checkers-h">Checkers</h2>
+      <p>An old game on a chessboard: pieces move diagonally, capture by jumping over the opponent, and become kings when they reach the far side.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>Goal</h4><ul><li>Capture all enemy pieces or block all enemy moves.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Setup</h4><ul><li>In Russian checkers each player has 12 pieces on the dark squares of the nearest three rows.</li><li>Other variants include international, Brazilian, English, Italian, Spanish, Turkish and losing checkers.</li></ul></div><figure><img src="/img/rules/ck_start.png" alt="Starting position in Russian checkers." loading="lazy"><figcaption>Starting position in Russian checkers.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>First move</h4><ul><li>White moves first.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Moves and actions</h4><ul><li>Move one square diagonally forward.</li><li>Jump over an enemy piece to the empty square beyond it. You can capture forwards or backwards.</li><li>Continue capturing with the same piece whenever possible.</li></ul></div><figure><img src="/img/rules/ck_chain.png" alt="One piece captures twice in a single turn." loading="lazy"><figcaption>One piece captures twice in a single turn.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Special cases</h4><ul><li>Captures are mandatory unless disabled in the settings.</li><li>A piece reaching the last row becomes a king and can move any distance diagonally.</li><li>The game ends in a draw after 15 consecutive moves by both sides using only kings without captures.</li></ul></div><figure><img src="/img/rules/ck_king.png" alt="A king moves any distance diagonally." loading="lazy"><figcaption>A king moves any distance diagonally.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Game over</h4><ul><li>A player with no pieces or no legal moves loses.</li><li>In losing checkers, the first player with no pieces or no moves wins.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Legal move</h4><ul><li>White can capture the piece on d4 from c3.</li><li>Capture is mandatory. Jump from c3 over d4 to e5.</li></ul></div><figure><img src="/img/rules/ck_ok.png" alt="Legal move" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Common mistake</h4><ul><li>The move g3–h4 is illegal when a capture is available.</li><li>The game indicates that you must capture.</li></ul></div><figure><img src="/img/rules/ck_bad.png" alt="Common mistake" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Download the game</a>
+    <a class="btn btn-glass" href="/play/index.html">Play in browser</a>
+  </div>
+</section>
+<section class="rules" id="rules-nardy" hidden aria-labelledby="rules-nardy-h">
+  <header class="rules-head">
+    <img src="/img/nardy.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Rules</p>
+      <h2 id="rules-nardy-h">Nardy</h2>
+      <p>One of the oldest games in the world: dice, 15 checkers and a race home. Luck rolls the dice, but the winner is whoever uses them best.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rv-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-rv="long">Long Nardy</button><button type="button" role="tab" aria-selected="false" data-rv="short">Short Nardy (backgammon)</button></div><div class="rv" data-rv="long"><div class="rule"><div class="rule-txt"><h4>Goal</h4><ul><li>Bring all 15 pieces home and remove them from the board first.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Setup</h4><ul><li>Each player starts with 15 pieces on one point.</li><li>Both players move in the same direction from their starting point towards home.</li></ul></div><figure><img src="/img/rules/nr_start_long.png" alt="Starting position." loading="lazy"><figcaption>Starting position.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>First move</h4><ul><li>Each player rolls one die. The higher number wins the first turn.</li><li>That player rolls both dice for the first move.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Moves and actions</h4><ul><li>Roll two dice. Each number gives a separate move. Move one piece twice or two different pieces.</li><li>Two identical numbers give four moves.</li><li>Use both dice if possible. If only one can be used, use the higher number when possible.</li></ul></div><figure><img src="/img/rules/nr_steps_long.png" alt="The dice are on the central bar. Circles show possible destinations." loading="lazy"><figcaption>The dice are on the central bar. Circles show possible destinations.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Special cases</h4><ul><li>There is no capture. You cannot land on any point occupied by an opponent.</li><li>Move only one piece from the starting point per turn. On the first roll of 6-6, 4-4 or 3-3 you may move two.</li><li>You cannot block six consecutive points unless an enemy piece is already ahead of the blockade.</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>Game over</h4><ul><li>Once all pieces are home, remove them with an exact roll or a higher number if no piece is farther away.</li><li>Remove all pieces first to win. A win counts double if the opponent has removed none.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Legal move</h4><ul><li>The first roll is 6 and 5.</li><li>Move one piece from the starting point by 6 and then by 5.</li></ul></div><figure><img src="/img/rules/nr_ok_long.png" alt="Legal move" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Common mistake</h4><ul><li>You cannot move two pieces from the starting point with 6 and 5.</li><li>The game blocks the second piece.</li></ul></div><figure><img src="/img/rules/nr_bad_long.png" alt="Common mistake" loading="lazy"></figure></div></div><div class="rv" data-rv="short" hidden><div class="rule"><div class="rule-txt"><h4>Goal</h4><ul><li>Bring all 15 pieces home and remove them from the board first.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Setup</h4><ul><li>Each player starts with groups of 2, 5, 3 and 5 pieces on four points.</li><li>Players move in opposite directions towards their own home boards.</li></ul></div><figure><img src="/img/rules/nr_start_short.png" alt="Starting position." loading="lazy"><figcaption>Starting position.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>First move</h4><ul><li>Each player rolls one die. The higher number wins the first turn.</li><li>The two opening dice determine the first move.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Moves and actions</h4><ul><li>Roll two dice. Each number gives a separate move. Move one piece twice or two different pieces.</li><li>Two identical numbers give four moves.</li><li>Use both dice if possible. If only one can be used, use the higher number when possible.</li></ul></div><figure><img src="/img/rules/nr_steps_short.png" alt="The dice are on the central bar. Circles show possible destinations." loading="lazy"><figcaption>The dice are on the central bar. Circles show possible destinations.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Special cases</h4><ul><li>Landing on a single enemy piece sends it to the central bar.</li><li>Return captured pieces to play before moving any other piece.</li><li>A point with two or more enemy pieces is blocked.</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>Game over</h4><ul><li>Once all pieces are home, remove them with an exact roll or a higher number if no piece is farther away.</li><li>A win counts double if the opponent has removed no pieces. It counts triple if an enemy piece also remains on the bar or in your home board.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Legal move</h4><ul><li>The dice show 5 and 3. One black piece stands alone.</li><li>White moves three points and sends the black piece to the bar.</li></ul></div><figure><img src="/img/rules/nr_ok_short.png" alt="Legal move" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Common mistake</h4><ul><li>You cannot move five points because four black pieces occupy the destination.</li><li>Two or more enemy pieces block a point.</li></ul></div><figure><img src="/img/rules/nr_bad_short.png" alt="Common mistake" loading="lazy"></figure></div></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Download the game</a>
+    <a class="btn btn-glass" href="/play/index.html">Play in browser</a>
+  </div>
+</section>
+<section class="rules" id="rules-chess" hidden aria-labelledby="rules-chess-h">
+  <header class="rules-head">
+    <img src="/img/chess.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Rules</p>
+      <h2 id="rules-chess-h">Chess</h2>
+      <p>A game with no luck at all: two armies of 16 pieces and one goal — checkmate the opponent&#x27;s king.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>Goal</h4><ul><li>Checkmate the enemy king.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Setup</h4><ul><li>Each player starts with 16 pieces: a king, a queen, two rooks, two bishops, two knights and eight pawns.</li><li>Place the board with a light square at the bottom right.</li></ul></div><figure><img src="/img/rules/ch_start.png" alt="Starting position." loading="lazy"><figcaption>Starting position.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>First move</h4><ul><li>White starts and players alternate turns.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Moves and actions</h4><ul><li>The king moves one square in any direction. The queen moves any distance in a straight line or diagonally.</li><li>Rooks move horizontally or vertically. Bishops move diagonally.</li><li>Knights move in an L shape and can jump over pieces.</li><li>Pawns advance one square or two from their starting position. They capture diagonally.</li></ul></div><figure><img src="/img/rules/ch_knight.png" alt="The knight has eight moves here, including one capture." loading="lazy"><figcaption>The knight has eight moves here, including one capture.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Special cases</h4><ul><li>When castling, move the king two squares towards the rook. The rook moves to the other side of the king.</li><li>If an enemy pawn just advanced two squares past yours, you may immediately capture it as if it had advanced only one.</li><li>Promote a pawn reaching the last row to a queen, rook, bishop or knight.</li><li>When the king is in check, block the attack, move the king or capture the attacker.</li></ul></div><figure><img src="/img/rules/ch_ep.png" alt="Black just moved from d7 to d5. The pawn on e5 captures en passant." loading="lazy"><figcaption>Black just moved from d7 to d5. The pawn on e5 captures en passant.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Game over</h4><ul><li>Checkmate wins the game when the king cannot escape check.</li><li>A draw occurs after stalemate, 50 moves without captures or pawn moves, three repetitions of a position or insufficient material for checkmate.</li><li>You may resign. In timed games you lose when your time runs out.</li></ul></div><figure><img src="/img/rules/ch_mate.png" alt="Checkmate. The king&#x27;s own pawns block its escape." loading="lazy"><figcaption>Checkmate. The king&#x27;s own pawns block its escape.</figcaption></figure></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Legal move</h4><ul><li>Neither king nor rook has moved. The path is clear and the king is safe throughout the move.</li><li>Castle by moving the king from e1 to g1. The rook moves to f1 automatically.</li></ul></div><figure><img src="/img/rules/ch_ok.png" alt="Legal move" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Common mistake</h4><ul><li>The knight on e2 protects the king from the rook on e8.</li><li>Moving the knight would expose your king to check.</li></ul></div><figure><img src="/img/rules/ch_bad.png" alt="Common mistake" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Download the game</a>
+    <a class="btn btn-glass" href="/play/index.html">Play in browser</a>
+  </div>
+</section>
+<section class="rules" id="rules-poker" hidden aria-labelledby="rules-poker-h">
+  <header class="rules-head">
+    <img src="/img/poker.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">Rules</p>
+      <h2 id="rules-poker-h">Poker</h2>
+      <p>The world&#x27;s best-known card game. Two cards in hand, five on the table: make the best hand, bet, bluff and take the pot.</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>Goal</h4><ul><li>Win all the chips at the table.</li><li>Whoever runs out of chips is out. The chips are virtual: no money and no purchases.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Setup</h4><ul><li>Everyone gets two cards that only they can see.</li><li>The two players after the dealer post forced bets — the small and big blind. The “D” button marks the dealer and moves on every hand.</li></ul></div><figure><img src="/img/rules/pk_deal_en.png" alt="Two cards are yours alone; the five in the middle are shared by everyone." loading="lazy"><figcaption>Two cards are yours alone; the five in the middle are shared by everyone.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>First move</h4><ul><li>The player after the big blind acts first.</li><li>Heads-up, the dealer posts the small blind and acts first before the flop, then second.</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Moves and actions</h4><ul><li>On your turn: “Fold” — leave the hand, “Check” — pass if there&#x27;s no bet, “Call” — match the bet, “Raise” — increase it, “All-in” — bet all your chips.</li><li>After betting the shared cards are dealt: first three (the flop), then one more (the turn) and the last (the river). Each is followed by a new betting round.</li><li>Your hand is the best five of seven cards: your two plus the five shared ones.</li></ul></div><figure><img src="/img/rules/pk_best_en.png" alt="The best five of seven cards: a royal flush here." loading="lazy"><figcaption>The best five of seven cards: a royal flush here.</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>Special cases</h4><ul><li>A player who is all-in only plays for the part of the pot they could match. The rest goes to a side pot played by the others.</li><li>Equal hands split the pot.</li><li>The uncalled part of a bet goes back to its owner. Blinds can rise every few hands, as chosen before the game.</li></ul></div><figure><img src="/img/rules/pk_split_en.png" alt="The straight is on the board and both play it — the pot is split in half." loading="lazy"><figcaption>The straight is on the board and both play it — the pot is split in half.</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>Game over</h4><ul><li>If everyone but one player folds, the pot is theirs and no cards are shown.</li><li>Otherwise cards are shown after the river. Hands from strongest: royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, pair, high card.</li><li>The game ends when one player has all the chips.</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>Legal move</h4><ul><li>Five hearts make a flush; the opponent has a straight.</li><li>A flush beats a straight — the pot is yours.</li></ul></div><figure><img src="/img/rules/pk_ok_en.png" alt="Legal move" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>Common mistake</h4><ul><li>Ace and five of hearts, with two more hearts on the board.</li><li>Four hearts aren&#x27;t a flush yet: you need five cards of one suit.</li></ul></div><figure><img src="/img/rules/pk_bad_en.png" alt="Common mistake" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>Download the game</a>
+    <a class="btn btn-glass" href="/play/index.html">Play in browser</a>
+  </div>
+</section>
+</div>
+
+<div class="pick" id="mac-pick" hidden>
+  <div class="pick-bg" data-close></div>
+  <div class="pick-box" role="dialog" aria-modal="true" aria-labelledby="mac-pick-h">
+    <h3 id="mac-pick-h">How do you want to install on Mac?</h3>
+    <a class="pick-opt" id="mac-pick-tf" href="#">
+      <span class="pick-ico ico-c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2 3 2 6 0 9-2-3-2-6 0-9Z"/><path d="M12 12c3 2 6 2 9 0-3-2-6-2-9 0ZM12 12c-3 2-6 2-9 0 3-2 6-2 9 0ZM12 12c2 3 2 6 0 9-2-3-2-6 0-9Z"/></svg></span>
+      <span class="pick-txt"><b>Via TestFlight</b><span>Apple&#x27;s app for testers. The easiest way — new versions install in one tap.</span></span>
+      <svg class="pick-go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
+    <a class="pick-opt" id="mac-pick-zip" href="#">
+      <span class="pick-ico ico-o"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg></span>
+      <span class="pick-txt"><b>ZIP archive</b><span>Download and run without TestFlight. New versions are downloaded manually.</span></span>
+      <svg class="pick-go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
+    <button class="pick-cancel" type="button" data-close>Cancel</button>
+  </div>
+</div>
+
+<script src="/navigation.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

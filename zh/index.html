@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Turnclash — 海战棋、杜拉克、跳棋、双陆棋、国际象棋和扑克，和朋友在线3D对战</title>
+<meta name="description" content="和朋友在线或与电脑对战海战棋、杜拉克、跳棋、双陆棋（纳尔德）、国际象棋和扑克。真正的3D、语音聊天、凭房间码进入、无广告。支持 iPhone、Android、Mac、Windows 和浏览器。">
+<link rel="canonical" href="https://turnclash.com/zh/">
+<link rel="alternate" hreflang="uk" href="https://turnclash.com/">
+<link rel="alternate" hreflang="en" href="https://turnclash.com/en/">
+<link rel="alternate" hreflang="de" href="https://turnclash.com/de/">
+<link rel="alternate" hreflang="es" href="https://turnclash.com/es/">
+<link rel="alternate" hreflang="fr" href="https://turnclash.com/fr/">
+<link rel="alternate" hreflang="pl" href="https://turnclash.com/pl/">
+<link rel="alternate" hreflang="pt" href="https://turnclash.com/pt/">
+<link rel="alternate" hreflang="tr" href="https://turnclash.com/tr/">
+<link rel="alternate" hreflang="ja" href="https://turnclash.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://turnclash.com/ko/">
+<link rel="alternate" hreflang="zh" href="https://turnclash.com/zh/">
+<link rel="alternate" hreflang="ru" href="https://turnclash.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://turnclash.com/en/">
+<meta name="robots" content="index, follow, max-image-preview:large, noai, noimageai">
+<meta name="copyright" content="© 2026 LUX Company. All rights reserved.">
+<meta name="theme-color" content="#05070d">
+<meta property="og:site_name" content="Turnclash">
+<meta property="og:title" content="Turnclash — 和朋友在线畅玩3D经典棋牌游戏">
+<meta property="og:description" content="海战棋、杜拉克、跳棋、纳尔德、国际象棋和扑克。和朋友语音聊天对战，或与电脑对弈。无广告。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://turnclash.com/zh/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://turnclash.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://turnclash.com/img/share.jpg">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "VideoGame", "name": "Turnclash", "url": "https://turnclash.com/zh/", "image": "https://turnclash.com/img/share.jpg", "inLanguage": "zh-CN", "description": "3D经典棋牌游戏：海战棋、杜拉克、跳棋、双陆棋（纳尔德）、国际象棋和扑克。与朋友语音聊天在线对战，或与电脑对弈。", "genre": ["棋盘游戏", "纸牌游戏", "策略"], "gamePlatform": ["iOS", "Android", "macOS", "Windows", "Web browser"], "applicationCategory": "GameApplication", "operatingSystem": "iOS, Android, macOS, Windows, Web", "playMode": ["SinglePlayer", "MultiPlayer"], "author": {"@type": "Organization", "name": "LUX Company"}, "publisher": {"@type": "Organization", "name": "LUX Company"}}, {"@context": "https://schema.org", "@type": "WebSite", "name": "Turnclash", "url": "https://turnclash.com/zh/", "inLanguage": "zh-CN"}]</script>
+<script>window.TC = {"version_word": "测试版", "from_word": "", "soon": "即将推出", "tf_open": "在 TestFlight 中打开", "fb_short": "请简单描述一下发生了什么。", "fb_sending": "正在发送…", "fb_ok": "谢谢！我们已收到你的反馈。", "fb_err": "发送失败。请检查网络后重试。", "fb_mail": "正在打开邮件应用——只需点击发送。", "fb_later": "反馈功能即将开放。", "fb_k1": "错误", "fb_k2": "创意", "fb_k3": "其他", "lang": "zh", "langs": {"uk": {"path": "/", "hint": "Сайт українською", "tag": "uk"}, "en": {"path": "/en/", "hint": "View this site in English", "tag": "en"}, "de": {"path": "/de/", "hint": "Diese Seite auf Deutsch", "tag": "de"}, "es": {"path": "/es/", "hint": "Ver este sitio en español", "tag": "es"}, "fr": {"path": "/fr/", "hint": "Voir ce site en français", "tag": "fr"}, "pl": {"path": "/pl/", "hint": "Zobacz stronę po polsku", "tag": "pl"}, "pt": {"path": "/pt/", "hint": "Ver este site em português", "tag": "pt-br"}, "tr": {"path": "/tr/", "hint": "Bu siteyi Türkçe gör", "tag": "tr"}, "ja": {"path": "/ja/", "hint": "日本語で表示", "tag": "ja"}, "ko": {"path": "/ko/", "hint": "한국어로 보기", "tag": "ko"}, "zh": {"path": "/zh/", "hint": "查看简体中文版", "tag": "zh-cn"}, "ru": {"path": "/ru/", "hint": "Сайт на русском", "tag": "ru"}}};
+/* Мова: сайт сам відкриває сторінку мовою браузера, а вибір із меню запам'ятовує. Пошукових роботів не перекидаємо. */
+(function (T) {
+  try {
+    if (T.lang !== "uk" || /bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent)) return;
+    // Повернення зі сторінки гри має зберегти обрану мову й розділ.
+    if (document.referrer && new URL(document.referrer).origin === location.origin) return;
+    var saved = localStorage.getItem("tc-lang");
+    var want = saved && T.langs[saved] ? saved : "";
+    if (!want) {
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+      for (var i = 0; i < prefs.length && !want; i++) {
+        var two = String(prefs[i]).toLowerCase().slice(0, 2);
+        if (T.langs[two]) want = two;
+        else if (two === "be") want = "uk";
+      }
+      if (!want) want = "en";
+    }
+    if (want === T.lang || sessionStorage.getItem("tc-lang-jump")) return;
+    sessionStorage.setItem("tc-lang-jump", "1");
+    location.replace(T.langs[want].path + location.hash);
+  } catch (e) {}
+})(window.TC);
+</script>
+</head>
+<body>
+<!-- Згенеровано tools/site/build_site.py. Правити там, не тут. -->
+
+<div class="bg" aria-hidden="true">
+  <div class="bg-glow bg-glow-c"></div>
+  <div class="bg-glow bg-glow-o"></div>
+  <div class="bg-floor"></div>
+  <div class="bg-grain"></div>
+</div>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="/zh/" aria-label="Turnclash">
+      <img src="/icon.svg" alt="" width="34" height="34">
+      <span class="wordmark"><b>TURN</b><i>CLASH</i></span>
+    </a>
+    <nav class="nav">
+      <a href="#games">游戏</a>
+      <a href="#features">特色</a>
+      <a href="#download">安装</a>
+      <a href="#feedback">反馈</a>
+    </nav>
+    <details class="lang">
+      <summary aria-label="语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span>中文</span></summary>
+      <div class="lang-menu">
+        <a href="/" hreflang="uk" lang="uk" data-lang="uk">Українська</a>
+        <a href="/en/" hreflang="en" lang="en" data-lang="en">English</a>
+        <a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+        <a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a>
+        <a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+        <a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+        <a href="/pt/" hreflang="pt" lang="pt-BR" data-lang="pt">Português</a>
+        <a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+        <a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+        <a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
+        <a href="/zh/" hreflang="zh" lang="zh-CN" data-lang="zh" aria-current="true">简体中文</a>
+        <a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+
+  <!-- Перший екран: два промені назустріч, як у заставці гри -->
+  <section class="hero">
+    <div class="beams" aria-hidden="true">
+      <span class="beam beam-c"></span>
+      <span class="beam beam-o"></span>
+      <span class="flash"></span>
+    </div>
+
+    <div class="hero-in">
+      <div class="hero-text">
+        <a class="beta reveal" href="#beta"><span class="beta-tag">测试</span><span id="version">测试版 10.8</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+        <p class="eyebrow reveal"><span class="dot"></span>经典游戏 · 鲜活3D · 好友同桌</p>
+        <h1 class="reveal">
+          <span class="h1-turn">坐下吧。</span>
+          <span class="h1-clash">朋友们都在。</span>
+        </h1>
+        <p class="lead reveal">海战棋、杜拉克、跳棋、纳尔德、国际象棋、扑克——真正的3D，可与电脑或朋友对战。语音、聊天、房间码，以及无广告的公平游戏。</p>
+        <div class="actions reveal">
+          <a class="btn btn-primary" href="#download" data-get>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg>
+            下载游戏
+          </a>
+          <a class="btn btn-glass" href="/play/index.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+            在浏览器中游玩
+          </a>
+        </div>
+        <p class="first-run reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>在浏览器中首次启动可能需要一分钟左右——游戏只需下载一次。</p>
+        <ul class="platforms reveal">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>iPhone</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="2.5" width="15" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>iPad</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17V11a7 7 0 0 1 14 0v6z"/><path d="M8 5.5 6.6 3.5M16 5.5l1.4-2"/><circle cx="9.3" cy="10.5" r=".7"/><circle cx="14.7" cy="10.5" r=".7"/><path d="M5 13.5h14"/></svg>Android</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="11.5" rx="2"/><path d="M2 19.5h20"/></svg>Mac</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.6 10.5 4.6v6.9h-7zM12.5 4.3l8-1.1v8.3h-8zM3.5 12.5h7v6.9l-7-1zM12.5 12.5h8v8.3l-8-1.1z"/></svg>Windows</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c-2.3 0-3.6 1.9-3.6 4.4 0 1.5-.4 2.6-1.4 4-1.3 1.8-2.4 3.7-2.4 5.9 0 .9.3 1.6.8 2.1L8 20.8c1.2.5 2.6.7 4 .7s2.8-.2 4-.7l2.6-1.6c.5-.5.8-1.2.8-2.1 0-2.2-1.1-4.1-2.4-5.9-1-1.4-1.4-2.5-1.4-4 0-2.5-1.3-4.4-3.6-4.4Z"/><circle cx="10.6" cy="7.4" r=".6"/><circle cx="13.4" cy="7.4" r=".6"/><path d="M10.9 9.4 12 10.2l1.1-.8"/></svg>Linux</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z"/></svg>浏览器</li>
+        </ul>
+      </div>
+
+      <div class="fan" aria-hidden="true">
+        <div class="fan-card" style="--i:0"><img src="/img/durak.jpg" alt=""></div>
+        <div class="fan-card" style="--i:1"><img src="/img/checkers.jpg" alt=""></div>
+        <div class="fan-card" style="--i:2"><img src="/img/sea.jpg" alt=""></div>
+        <div class="fan-card" style="--i:3"><img src="/img/chess.jpg" alt=""></div>
+        <div class="fan-card" style="--i:4"><img src="/img/nardy.jpg" alt=""></div>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#games" aria-label="向下滚动"><span></span></a>
+  </section>
+
+  <!-- Ігри -->
+  <section class="section" id="games">
+    <div class="sec-head reveal">
+      <p class="eyebrow">游戏</p>
+      <h2>每款游戏，<em>都有专属牌桌</em></h2>
+      <p class="sec-lead">每款游戏都单独打造：专属的光照、棋盘、棋子和规则。每款都有3D和2D、不同难度的电脑对手、计时器和好友对战。新游戏会随更新加入。</p>
+    </div>
+
+    <div class="games">
+      <article class="game tilt reveal" style="--acc:#52adff">
+        <img src="/img/sea.jpg" alt="3D海战棋：黄昏海面网格上的舰队" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13"/><path d="M12 4.5 18 14h-6z"/><path d="M12 7 7.5 14H12"/><path d="M3.5 17h17l-2.2 3.5H5.7z"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/zh/sea/">海战棋</a></h3>
+          <button type="button" class="game-more" data-game="sea" aria-haspopup="dialog" aria-label="海战棋 — 玩法">玩法<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#ff6b6b">
+        <img src="/img/durak.jpg" alt="杜拉克：绿色桌布上的纸牌" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="10" height="14" rx="2" transform="rotate(-12 8.5 12)"/><rect x="10.5" y="5" width="10" height="14" rx="2" transform="rotate(10 15.5 12)"/></svg></span>
+        <span class="game-seats" title="2–6"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2–6</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/zh/durak/">杜拉克</a></h3>
+          <button type="button" class="game-more" data-game="durak" aria-haspopup="dialog" aria-label="杜拉克 — 玩法">玩法<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#ffbd57">
+        <img src="/img/checkers.jpg" alt="3D棋盘上的跳棋" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="9" rx="7.5" ry="3.2"/><path d="M4.5 9v3.5c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2V9"/><path d="M4.5 12.5V16c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2v-3.5"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/zh/checkers/">跳棋</a></h3>
+          <button type="button" class="game-more" data-game="checkers" aria-haspopup="dialog" aria-label="跳棋 — 玩法">玩法<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#6be699">
+        <img src="/img/nardy.jpg" alt="摆着棋子和骰子的纳尔德（双陆棋）棋盘" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="10" height="10" rx="2.2" transform="rotate(-10 8 12)"/><rect x="11" y="9" width="10" height="10" rx="2.2" transform="rotate(12 16 14)"/><circle cx="6.3" cy="10.2" r=".9"/><circle cx="9.6" cy="13.6" r=".9"/><circle cx="16" cy="14" r=".9"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/zh/nardy/">纳尔德</a></h3>
+          <button type="button" class="game-more" data-game="nardy" aria-haspopup="dialog" aria-label="纳尔德 — 玩法">玩法<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#b39aff">
+        <img src="/img/chess.jpg" alt="绿色棋盘上的国际象棋对局" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h11"/><path d="M8.5 20c0-3.5 1.4-5.3 3-7l-3.6.6L6.5 11 11 5.5l1-2.5 1.2 2.6c3.2 1.4 4.8 4.8 4.8 9V20"/><circle cx="12.4" cy="8.6" r=".7"/></svg></span>
+        <span class="game-seats" title="2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/zh/chess/">国际象棋</a></h3>
+          <button type="button" class="game-more" data-game="chess" aria-haspopup="dialog" aria-label="国际象棋 — 玩法">玩法<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="game tilt reveal" style="--acc:#f2c14e">
+        <img src="/img/poker.jpg" alt="扑克：桌上的扑克牌和筹码" loading="lazy" width="640" height="922">
+        <span class="game-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.6"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg></span>
+        <span class="game-seats" title="2–6"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/><path d="M15.5 6a3 3 0 0 1 0 5.6M17.5 13.9c1.9.7 3 2.6 3 5.1"/></svg>2–6</span>
+        <div class="game-body">
+          <span class="game-bar"></span>
+          <h3><a href="/zh/poker/">扑克</a></h3>
+          <button type="button" class="game-more" data-game="poker" aria-haspopup="dialog" aria-label="扑克 — 玩法">玩法<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Можливості -->
+  <section class="section" id="features">
+    <div class="sec-head reveal">
+      <p class="eyebrow">特色</p>
+      <h2>一起玩，<em>就像围坐一桌</em></h2>
+    </div>
+
+    <div class="bento">
+      <div class="tile tile-wide reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="9" height="13" rx="2"/><rect x="14" y="8" width="7.5" height="11" rx="1.8"/><path d="M6 15h2M16.8 16h2"/></svg></div>
+        <h3>人人都能一起玩</h3>
+        <p>iPhone 对 Android，Mac 对 Windows——朋友无需安装，直接用浏览器即可加入。语音在各平台之间同样可用。</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></div>
+        <h3>通话与最多8人语音</h3>
+        <p>直接给朋友打电话，或在好友房间相聚——最多8人语音加聊天。在 iPhone 上，即使游戏在后台，来电也像普通电话一样响起，降噪和回声消除让声音清晰。</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>观看朋友的对局</h3>
+        <p>征得同意后，实时观看朋友对局：他的牌桌、他的每一步、每个瞬间。</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.6-2.1-.4-1.2.4-2.4 1.7-2.4H18a3 3 0 0 0 3-3 9 9 0 0 0-9-7.5Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="8" r="1"/></svg></div>
+        <h3>你的风格</h3>
+        <p>用游戏角色贴纸逗逗对手，主题从深色到浅色任你选。牌桌氛围随一天中的时间而变化。</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg></div>
+        <h3>无网也能玩</h3>
+        <p>在家连同一个 Wi-Fi，即使断网也能两人对战。</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5 12 21l9-4.5"/></svg></div>
+        <h3>真正的3D与清爽的2D</h3>
+        <p>媲美大作的光影与材质。想要简洁？随时切换到2D，对局中也可以。</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><circle cx="17.5" cy="17.5" r="3.5"/></svg></div>
+        <h3>每款游戏都有深度</h3>
+        <p>8种跳棋。杜拉克支持24、36或52张牌、最多6人。海战有武器库和水雷。</p>
+      </div>
+      <div class="tile reveal">
+        <div class="tile-ico ico-c"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h6"/></svg></div>
+        <h3>大厅与房间码</h3>
+        <p>快速游戏、邀请好友，以及凭房间码进入的房间。</p>
+      </div>
+      <div class="tile tile-full tile-accent reveal">
+        <div class="tile-ico ico-o"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+        <h3>公平游戏</h3>
+        <p>没有广告，没有任务，没有战斗通行证。只有游戏，以及和你一起玩的人。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Встановити -->
+  <section class="section" id="download">
+    <div class="sec-head reveal">
+      <p class="eyebrow">安装</p>
+      <h2>在你的<em>任何设备上</em></h2>
+      <p class="sec-lead">iPhone、Android、Mac 和 Windows 上的朋友可以在同一个房间一起玩。</p>
+    </div>
+
+    <div class="beta-note reveal" id="beta">
+      <div class="beta-note-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg></div>
+      <div>
+        <h3>目前仍是测试版</h3>
+        <p>游戏正在快速成长：新版本频繁发布，部分功能可能还不够完美。首次启动会比之后更慢——游戏正在为你的设备做准备。保持更新，第一时间体验新内容。</p>
+      </div>
+    </div>
+
+    <div class="get">
+      <div class="plat reveal" id="test">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+        <h3>iPhone 和 iPad</h3>
+        <p>通过 Apple TestFlight 安装。请先安装<a href="https://apps.apple.com/app/testflight/id899247664" target="_blank" rel="noopener">App Store 中的 TestFlight</a>。</p>
+        <a class="dl btn btn-primary" id="tf-ios" href="#"><span id="tf-ios-note">即将推出</span></a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M5 17V11a7 7 0 0 1 14 0v6z"/><path d="M8 5.5 6.6 3.5M16 5.5l1.4-2"/><circle cx="9.3" cy="10.5" r=".7"/><circle cx="14.7" cy="10.5" r=".7"/><path d="M5 13.5h14"/></svg></div>
+        <h3>Android</h3>
+        <p>APK 文件。下载后请允许通过浏览器安装。</p>
+        <a class="dl btn btn-primary" data-file="Turnclash-Android.apk" href="#">下载 APK</a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="11.5" rx="2"/><path d="M2 19.5h20"/></svg></div>
+        <h3>Mac</h3>
+        <p>最简单的方式是 TestFlight。如不适用，也可下载 ZIP 压缩包。</p>
+        <a class="dl btn btn-primary" id="tf-mac" href="#"><span id="tf-mac-note">即将推出</span></a>
+        <a class="dl link-sm" data-file="Turnclash-Mac.zip" href="#">Mac 版 ZIP 压缩包</a>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M3.5 5.6 10.5 4.6v6.9h-7zM12.5 4.3l8-1.1v8.3h-8zM3.5 12.5h7v6.9l-7-1zM12.5 12.5h8v8.3l-8-1.1z"/></svg></div>
+        <h3>Windows</h3>
+        <p>适用于 64 位 Windows 的 ZIP 压缩包。解压后运行 Turnclash.exe。</p>
+        <a class="dl btn btn-primary" data-file="Turnclash-Windows-x64.zip" href="#">下载 ZIP</a>
+      </div>
+      <div class="plat plat-soon reveal">
+        <div class="plat-ico"><svg viewBox="0 0 24 24"><path d="M12 2.8c-2.3 0-3.6 1.9-3.6 4.4 0 1.5-.4 2.6-1.4 4-1.3 1.8-2.4 3.7-2.4 5.9 0 .9.3 1.6.8 2.1L8 20.8c1.2.5 2.6.7 4 .7s2.8-.2 4-.7l2.6-1.6c.5-.5.8-1.2.8-2.1 0-2.2-1.1-4.1-2.4-5.9-1-1.4-1.4-2.5-1.4-4 0-2.5-1.3-4.4-3.6-4.4Z"/><circle cx="10.6" cy="7.4" r=".6"/><circle cx="13.4" cy="7.4" r=".6"/><path d="M10.9 9.4 12 10.2l1.1-.8"/></svg></div>
+        <h3>Linux</h3>
+        <p>Linux 版本正在准备中。如果你在等待，请通过反馈告诉我们。</p>
+        <a class="btn btn-glass off" aria-disabled="true">即将推出</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Відгук -->
+  <section class="section" id="feedback">
+    <div class="fb reveal">
+      <div class="fb-text">
+        <p class="eyebrow">反馈</p>
+        <h2>帮助我们<em>让游戏更好</em></h2>
+        <p class="sec-lead">发现了问题、有好点子，或者只是想说说喜欢什么？每条消息我们都会亲自阅读——新功能正是由此而来。</p>
+        <ul class="fb-points">
+          <li><span>🐞</span>错误与卡顿</li>
+          <li><span>💡</span>创意与新游戏</li>
+          <li><span>❤️</span>你喜欢的地方</li>
+        </ul>
+      </div>
+      <form class="fb-form" id="fb-form" novalidate>
+        <div class="fb-kinds" role="radiogroup" aria-label="反馈类型">
+          <label><input type="radio" name="kind" value="bug" checked><span>错误</span></label>
+          <label><input type="radio" name="kind" value="idea"><span>创意</span></label>
+          <label><input type="radio" name="kind" value="other"><span>其他</span></label>
+        </div>
+        <div class="fb-row">
+          <label class="fb-field">
+            <span>游戏</span>
+            <select name="game">
+              <option value="all">整个应用</option>
+              <option value="sea">海战棋</option>
+              <option value="durak">杜拉克</option>
+              <option value="checkers">跳棋</option>
+              <option value="nardy">纳尔德</option>
+              <option value="chess">国际象棋</option>
+              <option value="poker">扑克</option>
+            </select>
+          </label>
+          <label class="fb-field">
+            <span>设备</span>
+            <select name="device">
+              <option value="ios">iPhone 或 iPad</option><option value="android">Android</option><option value="mac">Mac</option><option value="windows">Windows</option><option value="web">浏览器</option>
+            </select>
+          </label>
+        </div>
+        <label class="fb-field">
+          <span>内容</span>
+          <textarea name="text" rows="5" maxlength="3000" placeholder="发生了什么？或者你希望看到什么？" required></textarea>
+        </label>
+        <label class="fb-field">
+          <span>联系方式 <i>（可选）</i></span>
+          <input name="contact" type="text" maxlength="120" placeholder="邮箱或 Telegram（@用户名）">
+        </label>
+        <button class="btn btn-primary fb-send" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-6 16-3-7-7-1Z"/></svg>
+          发送反馈
+        </button>
+        <p class="fb-status" id="fb-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Фінал -->
+  <section class="final reveal">
+    <img class="final-icon" src="/icon.svg" alt="" width="88" height="88">
+    <h2>轮到你了</h2>
+    <p>叫上朋友，坐到桌前。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#download" data-get>下载游戏</a>
+      <a class="btn btn-glass" href="/play/index.html">在浏览器中游玩</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand" href="/zh/"><img src="/icon.svg" alt="" width="26" height="26"><span class="wordmark"><b>TURN</b><i>CLASH</i></span></a>
+    <p class="foot-copy">© 2026 LUX Company. 版权所有。</p>
+    <p id="foot-version">测试版 10.8</p>
+  </div>
+  <nav class="foot-langs" aria-label="语言">
+    <a href="/" hreflang="uk" lang="uk" data-lang="uk">Українська</a>
+    <a href="/en/" hreflang="en" lang="en" data-lang="en">English</a>
+    <a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+    <a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a>
+    <a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+    <a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+    <a href="/pt/" hreflang="pt" lang="pt-BR" data-lang="pt">Português</a>
+    <a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+    <a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+    <a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
+    <a href="/zh/" hreflang="zh" lang="zh-CN" data-lang="zh" aria-current="true">简体中文</a>
+    <a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a>
+  </nav>
+</footer>
+
+<div class="pick rules-modal" id="rules-modal" hidden>
+  <div class="pick-bg" data-close></div>
+  <div class="rules-box" role="dialog" aria-modal="true">
+    <button class="rules-x" type="button" data-close aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="rules-scroll" id="rules-slot"></div>
+  </div>
+</div>
+<div class="rules-store">
+<section class="rules" id="rules-sea" hidden aria-labelledby="rules-sea-h">
+  <header class="rules-head">
+    <img src="/img/sea.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">规则</p>
+      <h2 id="rules-sea-h">海战棋</h2>
+      <p>两位海军上将，两支隐藏的舰队。在自己的棋盘上布置舰船，轮流盲射，先找到并击沉对方舰队者获胜。</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>目标</h4><ul><li>首先将所有十艘敌舰都击落。</li><li>你的舰队是可见的,火箭射击,以找到隐藏的敌舰。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>准备</h4><ul><li>船舶:一艘长4号,两艘长3号,三艘长2号,四艘长1号。</li><li>将船舶放置垂直或垂直。</li><li>让船舶之间放置一个平方米的距离,即使是直径。</li></ul></div><figure><img src="/img/rules/sea_fleet_en.png" alt="法定舰队:红广场被禁止。" loading="lazy"><figcaption>法定舰队:红广场被禁止。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>先手</h4><ul><li>首先,你要点燃电脑。</li><li>在线,游戏随机选择并宣布第一名玩家。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>走法与操作</h4><ul><li>选择一个平方米的敌人网每射击。</li><li>火又一击,一失结束了你的转。</li><li>打击后,尝试沿着同一行或列的附近方位。</li></ul></div><figure><img src="/img/rules/sea_shots_en.png" alt="连续两次击中,显示船的方向,试试或结束。" loading="lazy"><figcaption>连续两次击中,显示船的方向,试试或结束。</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>特殊情况</h4><ul><li>当船只沉没时,周围的空广场会自动标记。</li><li>在先进模式下,每个玩家在战斗前放置一块矿,并且可以一次使用每支武器。</li><li>一个萨尔沃击中了一个3×3区域,雷达计算了无缝的部分,一艘涡轮机在一行中前往第一艘船,一场空袭击中了四个平方线。</li><li>射击敌人矿损害你的船只之一  ⁇ 和炸弹安全地摧毁矿井。</li></ul></div><figure><img src="/img/rules/sea_sunk_en.png" alt="破坏者已经沉没了,附近的广场自动标记。" loading="lazy"><figcaption>破坏者已经沉没了,附近的广场自动标记。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>对局结束</h4><ul><li>第一名打击整个敌方舰队的球员赢得了胜利。</li><li>投降在休息菜单中,以便给你的对手胜利。</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>正确走法</h4><ul><li>把游轮放在战舰底下,他们之间有一个空的行列。</li><li>这是合法的,因为船只不触摸。</li></ul></div><figure><img src="/img/rules/sea_ok_en.png" alt="正确走法" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>常见错误</h4><ul><li>破坏者对战舰进行直径触摸。</li><li>游戏拒绝这个位置,并以红色标记了广场。</li></ul></div><figure><img src="/img/rules/sea_bad_en.png" alt="常见错误" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>下载游戏</a>
+    <a class="btn btn-glass" href="/play/index.html">在浏览器中游玩</a>
+  </div>
+</section>
+<section class="rules" id="rules-durak" hidden aria-labelledby="rules-durak-h">
+  <header class="rules-head">
+    <img src="/img/durak.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">规则</p>
+      <h2 id="rules-durak-h">杜拉克</h2>
+      <p>前苏联地区最受欢迎的纸牌游戏。防守、追加出牌、尽快出完手牌——最后还拿着牌的人就是“杜拉克”，也就是傻瓜。</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>目标</h4><ul><li>放下所有的卡片。</li><li>最后持有卡的玩家失去了。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>准备</h4><ul><li>在比赛前,选择24、36或52张卡片。</li><li>每個玩家交付六張卡,最後一張卡是面對面,決定了鼓套。</li></ul></div><figure><img src="/img/rules/durak_deal_en.png" alt="每個玩家都有六張卡,每個玩家有六張卡。" loading="lazy"><figcaption>每個玩家都有六張卡,每個玩家有六張卡。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>先手</h4><ul><li>最低的球员开始了。</li><li>您可以在游戏设置中选择一个随机的第一名玩家。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>走法与操作</h4><ul><li>攻击者打一张牌,防守者必须打。</li><li>使用相同的衣服或一张高卡,只有一个高卡击中一张高。</li><li>添加与桌子上的排名相匹配的卡片 攻击仅限于六张卡片和防守者的手中的卡片数量。</li><li>成功防守后,放弃卡片,让防守者攻击,否则防守者将所有卡片拿走,并将船只转动。</li></ul></div><figure><img src="/img/rules/durak_beats_en.png" alt="这些牌可以打九个心脏。" loading="lazy"><figcaption>这些牌可以打九个心脏。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>特殊情况</h4><ul><li>每次比赛后,每张卡都拿到六张,攻击者拿到第一张,防守者拿到最后一张。</li><li>在转换模式中,播放相同排名的卡,将攻击转移到下一个玩家。</li><li>您可以将第一次攻击限制到五张卡。</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>对局结束</h4><ul><li>一旦地板空了,玩家在卡片中跑出去后离开游戏。</li><li>最后还有手牌的玩家输。双方同时出完手牌则为平局。</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>正确走法</h4><ul><li>方块是王牌花色。桌上是红桃9。</li><li>红桃Q能压过红桃9。</li></ul></div><figure><img src="/img/rules/durak_ok_en.png" alt="正确走法" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>常见错误</h4><ul><li>黑桃K不能压过红桃9。</li><li>只能用更大的红桃或王牌。</li></ul></div><figure><img src="/img/rules/durak_bad_en.png" alt="常见错误" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>下载游戏</a>
+    <a class="btn btn-glass" href="/play/index.html">在浏览器中游玩</a>
+  </div>
+</section>
+<section class="rules" id="rules-checkers" hidden aria-labelledby="rules-checkers-h">
+  <header class="rules-head">
+    <img src="/img/checkers.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">规则</p>
+      <h2 id="rules-checkers-h">跳棋</h2>
+      <p>在国际象棋棋盘上进行的古老游戏：棋子斜走，跳过对手吃子，走到底线即升为王。</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>目标</h4><ul><li>抓住所有的敌人碎片或阻止所有的敌人动作。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>准备</h4><ul><li>在俄罗斯检查中,每个玩家在最接近的三行的黑暗广场上有12块。</li><li>其他选项包括国际,巴西,英语,意大利,西班牙,土耳其和输球检查员。</li></ul></div><figure><img src="/img/rules/ck_start.png" alt="俄罗斯检查员的初步位置。" loading="lazy"><figcaption>俄罗斯检查员的初步位置。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>先手</h4><ul><li>白人先行走。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>走法与操作</h4><ul><li>将一个平方米转向前方。</li><li>跳过一个敌人的碎片到空的广场,你可以抓到前或后。</li><li>随时随地用同一件东西抓住。</li></ul></div><figure><img src="/img/rules/ck_chain.png" alt="一件片段在单一旋转中捕获两次。" loading="lazy"><figcaption>一件片段在单一旋转中捕获两次。</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>特殊情况</h4><ul><li>捕获是强制性的,除非在设置中残疾。</li><li>到达最后一行的一块变成一个国王,可以随机移动任何距离。</li><li>游戏结束后,连续15次从双方移动,只使用王没有捕捉。</li></ul></div><figure><img src="/img/rules/ck_king.png" alt="王可以随心所欲地移动任何距离。" loading="lazy"><figcaption>王可以随心所欲地移动任何距离。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>对局结束</h4><ul><li>没有零件或法律运动的玩家失败。</li><li>在输球中,没有零件或没有动作的第一名玩家赢得了。</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>正确走法</h4><ul><li>白色可以从c3中捕获d4上的片段。</li><li>捕捉是必需的. 从c3跳过d4到e5。</li></ul></div><figure><img src="/img/rules/ck_ok.png" alt="正确走法" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>常见错误</h4><ul><li>移动 g3 到 h4 是非法的,当捕获可用时。</li><li>游戏表明你必须抓住。</li></ul></div><figure><img src="/img/rules/ck_bad.png" alt="常见错误" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>下载游戏</a>
+    <a class="btn btn-glass" href="/play/index.html">在浏览器中游玩</a>
+  </div>
+</section>
+<section class="rules" id="rules-nardy" hidden aria-labelledby="rules-nardy-h">
+  <header class="rules-head">
+    <img src="/img/nardy.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">规则</p>
+      <h2 id="rules-nardy-h">纳尔德</h2>
+      <p>世界上最古老的游戏之一：骰子、15枚棋子和一场回家的竞赛。骰子靠运气，胜利属于最会利用它的人。</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rv-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-rv="long">长纳尔德</button><button type="button" role="tab" aria-selected="false" data-rv="short">短纳尔德（双陆棋）</button></div><div class="rv" data-rv="long"><div class="rule"><div class="rule-txt"><h4>目标</h4><ul><li>把所有15件都带回家,先从板上取出。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>准备</h4><ul><li>每位玩家每分点开始15分。</li><li>两名球员从出发点向家走同样的方向。</li></ul></div><figure><img src="/img/rules/nr_start_long.png" alt="起点位置。" loading="lazy"><figcaption>起点位置。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>先手</h4><ul><li>每個玩家都會打一個死,更高的數字獲得第一輪。</li><li>玩家在第一步中打破两条线。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>走法与操作</h4><ul><li>旋转两个尾巴,每个数字给出一个单独的动作,移动一个零件两次或两个不同的零件。</li><li>两个相同的数字给了四个动作。</li><li>如果可能,使用两种数字,如果只能使用一个,使用可能的更高的数字。</li></ul></div><figure><img src="/img/rules/nr_steps_long.png" alt=" ⁇ 是中央酒吧,圆圈显示可能的目的地。" loading="lazy"><figcaption> ⁇ 是中央酒吧,圆圈显示可能的目的地。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>特殊情况</h4><ul><li>没有捕捉,你不能在任何被对手占领的地点上着陆。</li><li>每轮从起点移动一个零件,在6、4、4或3-3的第一轮,你可以移动两个。</li><li>除非敌人一块已经在封锁前面,否则,你不能阻止连续六个点。</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>对局结束</h4><ul><li>一旦所有零件都回家,如果没有零件远离,用准确的旋转或更高的数字移除它们。</li><li>提取所有零件,以获胜,如果对手没有提取任何零件,则获胜数是双重的。</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>正确走法</h4><ul><li>第一轮是6和5。</li><li>从起点移动一个零件6次,然后5次。</li></ul></div><figure><img src="/img/rules/nr_ok_long.png" alt="正确走法" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>常见错误</h4><ul><li>不能从出发点移动两个零件,6和5。</li><li>游戏阻止了第二部分。</li></ul></div><figure><img src="/img/rules/nr_bad_long.png" alt="常见错误" loading="lazy"></figure></div></div><div class="rv" data-rv="short" hidden><div class="rule"><div class="rule-txt"><h4>目标</h4><ul><li>把所有15件都带回家,先从板上取出。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>准备</h4><ul><li>每位玩家每分为2、5、3和5分的组,每分为4分。</li><li>玩家向自己的主板移动相反的方向。</li></ul></div><figure><img src="/img/rules/nr_start_short.png" alt="起点位置。" loading="lazy"><figcaption>起点位置。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>先手</h4><ul><li>每個玩家都會打一個死,更高的數字獲得第一輪。</li><li>兩個開口指示第一個動作。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>走法与操作</h4><ul><li>旋转两个尾巴,每个数字给出一个单独的动作,移动一个零件两次或两个不同的零件。</li><li>两个相同的数字给了四个动作。</li><li>如果可能,使用两种数字,如果只能使用一个,使用可能的更高的数字。</li></ul></div><figure><img src="/img/rules/nr_steps_short.png" alt=" ⁇ 是中央酒吧,圆圈显示可能的目的地。" loading="lazy"><figcaption> ⁇ 是中央酒吧,圆圈显示可能的目的地。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>特殊情况</h4><ul><li>降落在一个敌人的片段,将其发送到中央酒吧。</li><li>返回捕获的片段玩之前移动任何其他片段。</li><li>一个有两个或多个敌人碎片的点被阻止。</li></ul></div></div>
+<div class="rule"><div class="rule-txt"><h4>对局结束</h4><ul><li>一旦所有零件都回家,如果没有零件远离,用准确的旋转或更高的数字移除它们。</li><li>一个胜利计算为双,如果对手没有删除任何零件,则计算为三,如果敌人也留在酒吧或在你的主板上。</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>正确走法</h4><ul><li>指示5和3:一块黑色单独站着。</li><li>白人移动了三个点,然后将黑色片送到酒吧。</li></ul></div><figure><img src="/img/rules/nr_ok_short.png" alt="正确走法" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>常见错误</h4><ul><li>不能移动五点,因为四个黑色碎片占据目的地。</li><li>两个或多个敌人碎片阻止一个点。</li></ul></div><figure><img src="/img/rules/nr_bad_short.png" alt="常见错误" loading="lazy"></figure></div></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>下载游戏</a>
+    <a class="btn btn-glass" href="/play/index.html">在浏览器中游玩</a>
+  </div>
+</section>
+<section class="rules" id="rules-chess" hidden aria-labelledby="rules-chess-h">
+  <header class="rules-head">
+    <img src="/img/chess.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">规则</p>
+      <h2 id="rules-chess-h">国际象棋</h2>
+      <p>完全没有运气成分的游戏：两支各16枚棋子的军队，唯一目标是将死对方的王。</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>目标</h4><ul><li>将死对方的王。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>准备</h4><ul><li>每個玩家開始有16個:一個國王,一個女王,兩個角落,兩個主教,兩個騎士和八個&lt;unk&gt;子。</li><li>把板放在右底,用轻方块。</li></ul></div><figure><img src="/img/rules/ch_start.png" alt="起点位置。" loading="lazy"><figcaption>起点位置。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>先手</h4><ul><li>白色开始,玩家转换转。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>走法与操作</h4><ul><li>王在任何方向移动一个平方,女王在任何距离移动一个直线或直线。</li><li>车沿横线或竖线移动，象沿斜线移动。</li><li>马走日字，可以跳过其他棋子。</li><li> ⁇  ⁇ 从他们的起点前进一个或两个方位,他们以直径捕获。</li></ul></div><figure><img src="/img/rules/ch_knight.png" alt="骑士在这里有八个动作,其中包括一个捕捉。" loading="lazy"><figcaption>骑士在这里有八个动作,其中包括一个捕捉。</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>特殊情况</h4><ul><li>城堡时,国王将两平方米向岩石移动,岩石向国王的另一边移动。</li><li>如果一个敌人只推出了两个平方米,你可以立即抓住它,好像它只推出了一个。</li><li>促使一只小羊到达最后一行,到一个女王,小羊,主教或骑士。</li><li>当国王在检查时,阻止攻击,移动国王或抓住攻击者。</li></ul></div><figure><img src="/img/rules/ch_ep.png" alt="黑色只是从d7移动到d5.e5的脚踏板通过。" loading="lazy"><figcaption>黑色只是从d7移动到d5.e5的脚踏板通过。</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>对局结束</h4><ul><li>检查员赢得比赛,当国王无法逃避检查时。</li><li>一个拖动发生在斯塔利马特之后,50个没有捕捉或脚动的动作,三个重复的位置或不足的材料来检查同事。</li><li>在时间的游戏中,你失去了当你的时间流逝。</li></ul></div><figure><img src="/img/rules/ch_mate.png" alt="查克同事:国王自己的脚阻止了逃避。" loading="lazy"><figcaption>查克同事:国王自己的脚阻止了逃避。</figcaption></figure></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>正确走法</h4><ul><li>王、石头都没有移动,路是清晰的,王在整个路上都安全。</li><li>王翼易位时，王从e1移到g1，车自动移到f1。</li></ul></div><figure><img src="/img/rules/ch_ok.png" alt="正确走法" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>常见错误</h4><ul><li>e2的马挡住了e8的车对王的攻击。</li><li>移走这匹马会让己方的王被将军。</li></ul></div><figure><img src="/img/rules/ch_bad.png" alt="常见错误" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>下载游戏</a>
+    <a class="btn btn-glass" href="/play/index.html">在浏览器中游玩</a>
+  </div>
+</section>
+<section class="rules" id="rules-poker" hidden aria-labelledby="rules-poker-h">
+  <header class="rules-head">
+    <img src="/img/poker.jpg" alt="" width="640" height="922">
+    <div class="rules-intro">
+      <p class="eyebrow">规则</p>
+      <h2 id="rules-poker-h">扑克</h2>
+      <p>世界上最著名的纸牌游戏。手中两张牌，桌上五张：组成最好的牌型，下注、诈唬，赢下底池。</p>
+    </div>
+  </header>
+  <div class="rules-body">
+<div class="rule"><div class="rule-txt"><h4>目标</h4><ul><li>赢得桌上所有筹码。</li><li>筹码输光即出局。筹码是虚拟的：不涉及金钱，也没有购买。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>准备</h4><ul><li>每人得到两张只有自己能看到的牌。</li><li>庄家之后的两人下强制注——小盲注和大盲注。“D”标记庄家，每手牌后轮到下一位。</li></ul></div><figure><img src="/img/rules/pk_deal_en.png" alt="两张牌只属于你，中间五张为所有人共用。" loading="lazy"><figcaption>两张牌只属于你，中间五张为所有人共用。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>先手</h4><ul><li>大盲注之后的玩家先行动。</li><li>单挑时庄家下小盲注，翻牌前先行动，之后后行动。</li></ul></div></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>走法与操作</h4><ul><li>轮到你时：“弃牌”——放弃本手，“过牌”——无人下注时不下注，“跟注”——跟上注额，“加注”——提高注额，“全押”——押上全部筹码。</li><li>下注后翻开公共牌：先三张（翻牌），再一张（转牌），最后一张（河牌）。每次翻开后都有新一轮下注。</li><li>牌型由七张牌中最好的五张组成：你的两张加五张公共牌。</li></ul></div><figure><img src="/img/rules/pk_best_en.png" alt="七张牌中最好的五张：这里是皇家同花顺。" loading="lazy"><figcaption>七张牌中最好的五张：这里是皇家同花顺。</figcaption></figure></div>
+<div class="rule has-fig"><div class="rule-txt"><h4>特殊情况</h4><ul><li>全押的玩家只争夺他能跟上的那部分底池，其余部分由其他人争夺——这就是边池。</li><li>牌型相同则平分底池。</li><li>未被跟注的部分退还给下注者。盲注可按开局前的设置每隔几手上涨。</li></ul></div><figure><img src="/img/rules/pk_split_en.png" alt="顺子就在桌面上，两人都用它——底池平分。" loading="lazy"><figcaption>顺子就在桌面上，两人都用它——底池平分。</figcaption></figure></div>
+<div class="rule"><div class="rule-txt"><h4>对局结束</h4><ul><li>如果除一人外都弃牌，底池归他，不需亮牌。</li><li>否则在河牌后亮牌。牌型由大到小：皇家同花顺、同花顺、四条、葫芦、同花、顺子、三条、两对、一对、高牌。</li><li>当一名玩家拥有全部筹码时，本局结束。</li></ul></div></div>
+<div class="rule rule-ok has-fig"><div class="rule-txt"><h4>正确走法</h4><ul><li>五张红桃是同花，对手是顺子。</li><li>同花大于顺子，底池归你。</li></ul></div><figure><img src="/img/rules/pk_ok_en.png" alt="正确走法" loading="lazy"></figure></div>
+<div class="rule rule-bad has-fig"><div class="rule-txt"><h4>常见错误</h4><ul><li>红桃A和红桃5，桌面上还有两张红桃。</li><li>四张红桃还不是同花：需要五张同花色的牌。</li></ul></div><figure><img src="/img/rules/pk_bad_en.png" alt="常见错误" loading="lazy"></figure></div>
+  </div>
+  <div class="rules-cta">
+    <a class="btn btn-primary" href="#download" data-get>下载游戏</a>
+    <a class="btn btn-glass" href="/play/index.html">在浏览器中游玩</a>
+  </div>
+</section>
+</div>
+
+<div class="pick" id="mac-pick" hidden>
+  <div class="pick-bg" data-close></div>
+  <div class="pick-box" role="dialog" aria-modal="true" aria-labelledby="mac-pick-h">
+    <h3 id="mac-pick-h">要如何在 Mac 上安装？</h3>
+    <a class="pick-opt" id="mac-pick-tf" href="#">
+      <span class="pick-ico ico-c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2 3 2 6 0 9-2-3-2-6 0-9Z"/><path d="M12 12c3 2 6 2 9 0-3-2-6-2-9 0ZM12 12c-3 2-6 2-9 0 3-2 6-2 9 0ZM12 12c2 3 2 6 0 9-2-3-2-6 0-9Z"/></svg></span>
+      <span class="pick-txt"><b>通过 TestFlight</b><span>Apple 面向测试者的应用。最简单，新版本一键安装。</span></span>
+      <svg class="pick-go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
+    <a class="pick-opt" id="mac-pick-zip" href="#">
+      <span class="pick-ico ico-o"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg></span>
+      <span class="pick-txt"><b>ZIP 压缩包</b><span>无需 TestFlight，下载后直接运行。新版本需手动下载。</span></span>
+      <svg class="pick-go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
+    <button class="pick-cancel" type="button" data-close>取消</button>
+  </div>
+</div>
+
+<script src="/navigation.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
